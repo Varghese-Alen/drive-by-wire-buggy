@@ -6,7 +6,7 @@ A single-seat electric off-road buggy you can study, change and build. A person 
 
 **Status:** digital prototype. The CAD, simulations and software are done. Nobody has built it yet, and no number here comes from a real car.
 
-**Start here:** download the project and open `index.html` in a browser. It is a workshop manual with a 360 degree view, films, charts and searchable parts lists.
+**Start here:** open the [workshop manual](https://varghese-alen.github.io/drive-by-wire-buggy/). It also works offline: download the project and open `index.html`. It is a manual with a 360 degree view, films, charts and searchable parts lists.
 
 ## Inside the by-wire units
 
