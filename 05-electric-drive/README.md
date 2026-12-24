@@ -34,4 +34,4 @@ The pedal has two sensors and no cable. The low-level controller reads both, app
 
 ## Before it moves
 
-Plan your own checks around two questions. Does every stop switch really cut the drive? Does the motor stay still when a pedal sensor fails? The [checklist starter](../BUILD.md) helps you begin.
+Plan your own checks around two questions. Does every stop switch really cut the drive? Does the motor stay still when a pedal sensor fails? [Planning your own checks](../BUILD.md) gives you a direction.

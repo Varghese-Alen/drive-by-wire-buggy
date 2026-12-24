@@ -99,6 +99,6 @@ If power fails, the servo lets go and **the car does not brake by itself**. The 
 
 ## Before it moves
 
-Plan your own checks around three questions. Does the foot brake work with no power? Do the front wheels lock first? What happens when the servo fails? The [checklist starter](../BUILD.md) helps you begin.
+Plan your own checks around three questions. Does the foot brake work with no power? Do the front wheels lock first? What happens when the servo fails? [Planning your own checks](../BUILD.md) gives you a direction.
 
 Data: `brake_balance.csv`, `brake_balance_with_valve.csv`, `bbw_response.csv`, `brake_results.json`. Models: `brake_sim.m` for the motion, `03-steer-by-wire/bywire_view.m` for the film. CAD parts: `cad/bywire_cutaway/`.

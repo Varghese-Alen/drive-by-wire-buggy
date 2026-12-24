@@ -10,7 +10,7 @@ Nothing here has been done yet. It shows how a real car could be brought to life
 | Computer steers, driver ready | prove that the driver can always take over |
 | Emergency stop, soft target | start slow and compare with the simulation |
 
-Move on only when the stage before gives no surprises. Write your own checks for each stage: the [checklist starter](../BUILD.md) helps you begin.
+Move on only when the stage before gives no surprises. Decide your own checks for each stage. [Planning your own checks](../BUILD.md) gives you a direction.
 
 Use a closed, empty area with one person holding the outside kill switch. Never test it without a driver, because the brakes need one as backup.
 

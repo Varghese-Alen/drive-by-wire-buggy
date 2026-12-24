@@ -54,7 +54,7 @@ MATLAB opens these CAD parts and moves them with the simulated motion: [steering
 | `cad/parts/` | every part to make, sorted by workshop: STEP, STL, and DXF for flat parts |
 | `cad/bywire_cutaway/` | the cut-open by-wire units, STL |
 
-`checklists/` holds a short starter to help you write your own checklist.
+[Build order](BUILD.md) also explains how to plan your own checks.
 
 ## Made with
 

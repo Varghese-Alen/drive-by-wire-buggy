@@ -42,12 +42,27 @@ This is a digital design. **No car has been built from it.** Treat the first bui
 
 Step 13 is the big one. A good manual car is useful by itself, and steps 14 to 17 can wait.
 
-## Make your own checklist
+## Planning your own checks
 
-Every build is different, so there is no finished list to tick here. This starter shows the areas worth checking, why they matter and what to ask. Copy it, then fill in checks for your own car.
+Every build is different, so there is no list to tick here. This is what I would think about. Use it to decide what your own checks should cover.
 
-<!-- checklist:starter-checklist -->
-Checklist to copy or print: [text](checklists/starter-checklist.txt), [spreadsheet](checklists/starter-checklist.csv)
+| Area | Why it matters | Think about |
+|---|---|---|
+| Structure | It protects the driver | Which joints would hurt someone if they failed? How will you know a weld is good? |
+| Suspension and wheels | Parts move, rub and work loose | What touches at full travel? What needs a second look after the first drive? |
+| Steering | The driver must always be able to steer | What happens when the power goes? How fast can a person take over? |
+| Brakes | They must work without any electronics | Which wheels lock first? Who brakes if the servo fails? |
+| Battery and wiring | High current starts fires | How do you make it safe to touch? What cuts the power, and who can reach it? |
+| Software and sensors | They fail quietly | What does the buggy do when a sensor lies or the computer stops? |
+| Place and people | Most of the risk is here | Who is watching, who can stop it, and what is your reason to call it off? |
+
+### How to go on from here
+
+1. Start with the areas that could hurt someone. Leave the rest for later.
+2. For each one, decide what "good" looks like as something you can see or measure.
+3. Decide when to look: once during the build, before every drive, or after a hard knock.
+4. Ask someone who did not build it to go through your list with you.
+5. Add to it every time something surprises you.
 
 ## Smaller ways to start
 

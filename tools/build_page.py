@@ -4,7 +4,7 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); rd=lambda p:open(
 f=lambda v,n=3:round(float(v),n)
 CH=[('build','Build order','BUILD.md'),('frame','Frame','01-frame/README.md'),('suspension','Suspension','02-suspension/README.md'),('steering','Steer-by-wire','03-steer-by-wire/README.md'),('brakes','Brakes','04-brakes/README.md'),('drive','Electric drive','05-electric-drive/README.md'),('autonomy','Self-driving','06-self-driving/README.md'),('wiring','Wiring','07-wiring/README.md'),('simulation','Simulation and IPG','08-simulation/README.md'),('drives','First drives','09-first-drives/README.md'),('assumed','Assumed measurements','ASSUMPTIONS.md')]
 def md(text,base,cid):
-    P=lambda u:u if re.match(r'https?:|#',u) else (lambda q:next(('#'+c for c,_,p in CH if p==q),q))(os.path.normpath(os.path.join(base,u)).replace('\\','/'))
+    P=lambda u:u if re.match(r'https?:|#',u) else (lambda q:next(('#'+c for c,_,p in CH+[('make','','parts/PARTS.md')] if p==q),'https://github.com/Varghese-Alen/drive-by-wire-buggy/blob/main/'+q if q.endswith('.md') else q))(os.path.normpath(os.path.join(base,u)).replace('\\','/'))
     def inl(s):
         s=html.escape(s,quote=False); s=re.sub(r'`([^`]+)`',lambda m:'<a href="%s"><code>%s</code></a>'%(P(m[1]),m[1]) if os.path.isfile(os.path.join(R,P(m[1]))) else '<code>%s</code>'%m[1],s); s=re.sub(r'!\[([^\]]*)\]\(([^)]+)\)',lambda m:'<img src="%s" alt="%s" loading="lazy">'%(P(m[2]),m[1]),s); s=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',lambda m:'<a href="%s">%s</a>'%(P(m[2]),m[1]),s); return re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',s)
     L=text.split('\n'); o=[]; i=0
@@ -14,9 +14,6 @@ def md(text,base,cid):
         elif l.startswith('# '): i+=1
         elif l.startswith('#'): n=len(l)-len(l.lstrip('#')); o.append('<h%d>%s</h%d>'%(n+1,inl(l[n:].strip()),n+1)); i+=1
         elif l.startswith('<!-- chart:'): o.append('<figure class="chart" data-chart="%s"></figure>'%re.search(r'chart:(\w+)',l)[1]); i+=1
-        elif l.startswith('<!-- checklist:'):
-            q=re.search(r'checklist:([\w-]+)',l)[1]; o.append('<div class="check"><button class="btn copy" type="button">Copy</button><a href="checklists/%s.txt" download>Text file</a><a href="checklists/%s.csv" download>Spreadsheet</a><pre>%s</pre></div>'%(q,q,html.escape(rd('checklists/%s.txt'%q).strip()))); i+=1
-            while i<len(L) and L[i].startswith('Checklist to copy'): i+=1
         elif l.startswith('<!--'): i+=1
         elif l.startswith('[!['):
             m=re.match(r'\[!\[([^\]]*)\]\(([^)]+)\)\]\(([^)]+)\)',l); o.append('<figure class="pic"><video controls muted loop playsinline preload="none" poster="%s" src="%s"></video><figcaption>%s</figcaption></figure>'%(P(m[2]),P(m[3]),m[1])); i+=1

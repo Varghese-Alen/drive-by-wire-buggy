@@ -90,6 +90,6 @@ So two limits must be set **inside the servo drive**, not only in the controller
 
 ## Before it moves
 
-Plan your own checks around three questions. Can the driver always steer? How fast does the clutch let go? What does the car do when a sensor is wrong? The [checklist starter](../BUILD.md) helps you begin.
+Plan your own checks around three questions. Can the driver always steer? How fast does the clutch let go? What does the car do when a sensor is wrong? [Planning your own checks](../BUILD.md) gives you a direction.
 
 CAD parts to turn and look at: `cad/bywire_cutaway/`. Data: `sbw_response.csv`, `sbw_runaway.csv`, `steer_results.json`. Models: `steer_sim.m` for the motion, `bywire_view.m` for the film.
