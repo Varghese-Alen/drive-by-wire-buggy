@@ -1,5 +1,5 @@
 """Blender 5.3 Cycles renders of the CAD meshes. blender -b -P render.py -- <mesh folder> <out folder> <mode> [args]
-modes: still <name> <samples> | spin <first> <last> <count> <samples>"""
+modes: still <name> <samples> | spin <first> <last> <count> <samples> | explode <first> <last> <count> <samples>"""
 import bpy,sys,os,json,math
 from mathutils import Vector as V
 a=sys.argv[sys.argv.index('--')+1:]; MESH,OUT,mode=a[:3]; bpy.ops.wm.read_factory_settings(use_empty=True); S=bpy.context.scene; idx=json.load(open(os.path.join(MESH,'index.json')))
@@ -58,9 +58,36 @@ def only(f,ghost=True):   # full colour for chosen parts, others faint
 def world(p): return root.matrix_world@V(p)
 def aim(p,az,el,dist,lens=70):  # look at a point given in vehicle metres
     view(az,el,dist); bpy.context.view_layer.update(); view(az,el,dist,look=tuple(world(p)),lens=lens)
+def apart():   # how far each part moves in the taken apart view
+    D={}
+    sh={'01_RollCage':(0,0,0),'02_Panels':(0,0,0),'03_FrontSuspension':(.45,0,0),'04_RearSuspension':(-.45,0,0),'05_Brakes':(0,0,-.0),'06_Wheels':(0,0,0),'07_Powertrain':(-.75,0,.45),'08_Steering_SBW':(.35,0,.75),'09_Cockpit':(0,0,.55),'10_Autonomy':(-.2,0,.7)}
+    for n,(o,g) in O.items():
+        d=V(sh.get(g,(0,0,0))); s=1 if n.endswith('_L') else -1 if n.endswith('_R') else 0; fr=1 if ('_F' in n or n.startswith('Front')) else -1
+        if g=='06_Wheels': d=V((.45*fr,.75*s,0))
+        elif g in('03_FrontSuspension','04_RearSuspension'): d+=V((0,.40*s,0))
+        elif n.startswith('Front') and g=='05_Brakes': d=V((.45,.55*s,0))
+        elif n.startswith('RearInb') or n.startswith('RearCal') : d=V((-.75,.25,.45))
+        elif g=='05_Brakes': d=V((.35,-.1,.75))
+        elif n.startswith('SidePanel'): d=V((0,.55*s,0))
+        elif n.startswith('Roof'): d=V((0,0,.35))
+        elif n.startswith('Firewall'): d=V((-.30,0,.15))
+        elif n.startswith('Skid'): d=V((0,0,0))
+        elif n.startswith(('GNSS_Ant','Stereo','ASAL','TSAL')): d=V((0,0,.55))
+        D[n]=d
+    return D
 if mode=='spin':
     i0,i1,n,sm=map(int,a[3:7]); res(1280,720)
     for i in range(i0,i1): view(-35+i*360/n,11,7.4,(0,0,.74),62); shot('spin_%02d.webp'%i,sm,84)
+elif mode=='explode':   # the car comes apart: frame 0 is whole, the last frame is fully apart
+    from bpy_extras.object_utils import world_to_camera_view as proj
+    i0,i1,n,sm=map(int,a[3:7]); res(1280,800); D=apart(); P0={k:o.location.copy() for k,(o,_) in O.items()}
+    for i in range(i0,i1):
+        t=i/(n-1); t=t*t*(3-2*t)
+        for k,(o,_) in O.items(): o.location=P0[k]+D[k]*t
+        view(-64+24*t,11+9*t,7.6+3.6*t,(0,0,.74+.06*t),66); shot('ex_%02d.webp'%i,sm,94)
+    bpy.context.view_layer.update()
+    for k,(o,_) in O.items():
+        if k.startswith(('Tyre','Battery','Motor','Steering','BBW_S','SBW_S','Roof','LowerArm','AirShock','Stereo','GNSS','Brake','Front','H_Arm')) : c=sum((o.matrix_world@V(v) for v in o.bound_box),V())/8; r=proj(S,co,c); print('AT',k,round(r.x*100,1),round(100-r.y*100,1))
 else:
     res(1920,1080); grp=lambda *k:(lambda n,g:any(n.startswith(q) or g==q for q in k))
     BASE={n:(o.location.copy(),o.data.materials[0],o.hide_render) for n,(o,_) in O.items()}
@@ -79,19 +106,6 @@ else:
      elif name=='autonomy': only(grp('10_Autonomy','08_Steering_SBW','BBW_')); view(-38,14,7.4,(0,0,.76),66)
      elif name=='frame': only(grp('01_RollCage'),False); view(-38,12,7.4,(0,0,.74),66)
      elif name=='exploded':
-         sh={'01_RollCage':(0,0,0),'02_Panels':(0,0,0),'03_FrontSuspension':(.45,0,0),'04_RearSuspension':(-.45,0,0),'05_Brakes':(0,0,-.0),'06_Wheels':(0,0,0),'07_Powertrain':(-.75,0,.45),'08_Steering_SBW':(.35,0,.75),'09_Cockpit':(0,0,.55),'10_Autonomy':(-.2,0,.7)}
-         for n,(o,g) in O.items():
-             d=V(sh.get(g,(0,0,0))); s=1 if n.endswith('_L') else -1 if n.endswith('_R') else 0; fr=1 if ('_F' in n or n.startswith('Front')) else -1
-             if g=='06_Wheels': d=V((.45*fr,.75*s,0))
-             elif g in('03_FrontSuspension','04_RearSuspension'): d+=V((0,.40*s,0))
-             elif n.startswith('Front') and g=='05_Brakes': d=V((.45,.55*s,0))
-             elif n.startswith('RearInb') or n.startswith('RearCal') : d=V((-.75,.25,.45))
-             elif g=='05_Brakes': d=V((.35,-.1,.75))
-             elif n.startswith('SidePanel'): d=V((0,.55*s,0))
-             elif n.startswith('Roof'): d=V((0,0,.35))
-             elif n.startswith('Firewall'): d=V((-.30,0,.15))
-             elif n.startswith('Skid'): d=V((0,0,0))
-             elif n.startswith(('GNSS_Ant','Stereo','ASAL','TSAL')): d=V((0,0,.55))
-             o.location=o.location+d
+         for n,d in apart().items(): O[n][0].location=O[n][0].location+d
          view(-40,20,11.2,(0,0,.80),66)
      shot(name+'.webp',sm)
