@@ -1,0 +1,37 @@
+{
+ "0005": {
+  "frames": 77,
+  "right_brake": 0,
+  "false_brake": 2,
+  "missed_brake": 2,
+  "right_clear": 73
+ },
+ "0048": {
+  "frames": 11,
+  "right_brake": 0,
+  "false_brake": 0,
+  "missed_brake": 0,
+  "right_clear": 11
+ },
+ "0052": {
+  "frames": 20,
+  "right_brake": 7,
+  "false_brake": 2,
+  "missed_brake": 0,
+  "right_clear": 11
+ },
+ "0014": {
+  "frames": 61,
+  "right_brake": 0,
+  "false_brake": 0,
+  "missed_brake": 2,
+  "right_clear": 59
+ },
+ "0059": {
+  "frames": 61,
+  "right_brake": 0,
+  "false_brake": 0,
+  "missed_brake": 0,
+  "right_clear": 61
+ }
+}

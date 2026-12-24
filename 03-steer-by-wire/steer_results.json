@@ -1,0 +1,8 @@
+{
+  "column_torque_parked_Nm": 22.678317592504317,
+  "servo_torque_parked_Nm": 0.86492439330680082,
+  "column_torque_at_rated_Nm": 33.2994,
+  "column_torque_at_peak_Nm": 99.8982,
+  "margin_on_rated": 1.4683364347541452,
+  "manual_wheel_force_N": 167.98753772225419
+}

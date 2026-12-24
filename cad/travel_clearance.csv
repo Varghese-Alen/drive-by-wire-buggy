@@ -1,0 +1,7 @@
+min_clearance_mm,part,cage_tube,at_wheel_travel_mm
+4.6,Front shock body,SIM_L,-75
+8.3,Front upper arm,FMID_L,100
+8.9,Half shaft,RMID_L,100
+9.0,Rear arm front tube,FABLOW_L,-75
+9.5,Front lower arm,LFS_L,-75
+9.7,Front shock body,SHKX,-75

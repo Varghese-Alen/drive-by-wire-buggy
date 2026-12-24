@@ -1,0 +1,5 @@
+case,time_to_90pct_force_ms,stroke_mm,overshoot_pct,peak_speed_mm_s
+"Full brake, 48 V supply",87.7,40.038107925278,0.21784846795001,618.112762266979
+"Half brake, 48 V supply",73.55,30.1961647722193,0.356365115992241,618.112762266979
+"Full brake, weak supply (24 V)",145.8,40.0690336065454,0.394769429661301,318.106872572018
+"Full brake, 7 mm/s catalogue actuator",NaN,3.41408450564289,-100,7.18956654014363

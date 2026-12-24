@@ -1,0 +1,150 @@
+{
+ "camber_front_max_diff_deg": 0.0036864298543299867,
+ "camber_rear_max_diff_deg": 0.003000266757819947,
+ "toe_max_diff_deg": 0.00764230815636535,
+ "shock_max_diff_mm": 0.049481339091983045,
+ "steady_turn": [
+  {
+   "speed_kmh": 10,
+   "adams_deg_s": 5.75,
+   "matlab_deg_s": 5.75,
+   "diff_pct": -0.1,
+   "roll_deg": 0.35
+  },
+  {
+   "speed_kmh": 20,
+   "adams_deg_s": 11.39,
+   "matlab_deg_s": 11.52,
+   "diff_pct": -1.1,
+   "roll_deg": 0.64
+  },
+  {
+   "speed_kmh": 30,
+   "adams_deg_s": 16.41,
+   "matlab_deg_s": 17.31,
+   "diff_pct": -5.2,
+   "roll_deg": 0.81
+  }
+ ],
+ "lane": [
+  {
+   "speed_kmh": 20,
+   "cleared": true,
+   "smallest_gap_m": 0.142,
+   "peak_g": 0.31,
+   "peak_roll_deg": 2.28,
+   "speed_end": 20.0,
+   "matlab_gap_m": 0.138,
+   "matlab_roll": 1.5
+  },
+  {
+   "speed_kmh": 21,
+   "cleared": true,
+   "smallest_gap_m": 0.139,
+   "peak_g": 0.34,
+   "peak_roll_deg": 2.49,
+   "speed_end": 21.0,
+   "matlab_gap_m": 0.135,
+   "matlab_roll": 1.66
+  },
+  {
+   "speed_kmh": 22,
+   "cleared": true,
+   "smallest_gap_m": 0.136,
+   "peak_g": 0.38,
+   "peak_roll_deg": 2.71,
+   "speed_end": 22.0,
+   "matlab_gap_m": 0.131,
+   "matlab_roll": 1.82
+  },
+  {
+   "speed_kmh": 23,
+   "cleared": true,
+   "smallest_gap_m": 0.13,
+   "peak_g": 0.41,
+   "peak_roll_deg": 2.92,
+   "speed_end": 23.0,
+   "matlab_gap_m": 0.124,
+   "matlab_roll": 1.99
+  },
+  {
+   "speed_kmh": 24,
+   "cleared": true,
+   "smallest_gap_m": 0.122,
+   "peak_g": 0.46,
+   "peak_roll_deg": 3.13,
+   "speed_end": 24.0,
+   "matlab_gap_m": 0.112,
+   "matlab_roll": 2.32
+  },
+  {
+   "speed_kmh": 25,
+   "cleared": true,
+   "smallest_gap_m": 0.107,
+   "peak_g": 0.52,
+   "peak_roll_deg": 3.43,
+   "speed_end": 25.0,
+   "matlab_gap_m": 0.076,
+   "matlab_roll": 2.66
+  },
+  {
+   "speed_kmh": 26,
+   "cleared": true,
+   "smallest_gap_m": 0.045,
+   "peak_g": 0.58,
+   "peak_roll_deg": 4.1,
+   "speed_end": 26.0,
+   "matlab_gap_m": 0.054,
+   "matlab_roll": 2.97
+  },
+  {
+   "speed_kmh": 27,
+   "cleared": false,
+   "smallest_gap_m": -0.72,
+   "peak_g": 0.68,
+   "peak_roll_deg": 4.98,
+   "speed_end": 26.2,
+   "matlab_gap_m": -5.848,
+   "matlab_roll": 3.21
+  },
+  {
+   "speed_kmh": 28,
+   "cleared": false,
+   "smallest_gap_m": -3.459,
+   "peak_g": 0.68,
+   "peak_roll_deg": 5.32,
+   "speed_end": 27.7,
+   "matlab_gap_m": null,
+   "matlab_roll": null
+  },
+  {
+   "speed_kmh": 29,
+   "cleared": false,
+   "smallest_gap_m": -3.228,
+   "peak_g": 0.69,
+   "peak_roll_deg": 5.38,
+   "speed_end": 28.3,
+   "matlab_gap_m": null,
+   "matlab_roll": null
+  },
+  {
+   "speed_kmh": 30,
+   "cleared": false,
+   "smallest_gap_m": -3.233,
+   "peak_g": 0.69,
+   "peak_roll_deg": 5.39,
+   "speed_end": 29.1,
+   "matlab_gap_m": null,
+   "matlab_roll": null
+  }
+ ],
+ "lane_cleared_kmh": 26,
+ "bump": {
+  "front_up_mm": 93.4,
+  "rear_up_mm": 85.0,
+  "body_peak_g": 5.98,
+  "matlab_front_mm": 97.8,
+  "matlab_rear_mm": 89.8,
+  "matlab_g": 7.2
+ }
+}

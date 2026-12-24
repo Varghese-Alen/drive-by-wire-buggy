@@ -1,0 +1,46 @@
+Checklist starter for a home-built buggy
+
+This is an idea of what to think about, not a complete list.
+Write your own checks for your own car.
+
+Structure
+Why: It protects the driver.
+Ask: Which joints would hurt someone if they failed? How will you know a weld is good?
+[ ] 
+[ ] 
+
+Suspension and wheels
+Why: Parts move, rub and work loose.
+Ask: What touches at full travel? What needs a second look after the first drive?
+[ ] 
+[ ] 
+
+Steering
+Why: The driver must always be able to steer.
+Ask: What happens when the power goes? How fast can a person take over?
+[ ] 
+[ ] 
+
+Brakes
+Why: They must work without any electronics.
+Ask: Which wheels lock first? Who brakes if the servo fails?
+[ ] 
+[ ] 
+
+Battery and wiring
+Why: High current starts fires.
+Ask: How do you make it safe to touch? What cuts the power, and who can reach it?
+[ ] 
+[ ] 
+
+Software and sensors
+Why: They fail quietly.
+Ask: What does the car do when a sensor lies or the computer stops?
+[ ] 
+[ ] 
+
+Place and people
+Why: Most of the risk is here.
+Ask: Who is watching, who can stop the car, and what is your reason to call it off?
+[ ] 
+[ ] 

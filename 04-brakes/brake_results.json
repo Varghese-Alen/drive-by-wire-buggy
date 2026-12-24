@@ -1,0 +1,15 @@
+{
+  "rear_pressure_factor_needed": 0.5975050802260794,
+  "disc_rise_one_stop_C": [
+    64.092102684695277,
+    44.8464177658544
+  ],
+  "disc_rise_ten_30kph_stops_C": [
+    173.86095563339651,
+    121.65369402629776
+  ],
+  "motor_torque_needed_Nm": 1.1265439103636374,
+  "force_at_rated_torque_N": 718.1680806106267,
+  "force_at_peak_torque_N": 2154.50424183188,
+  "bbw_peak_power_W": 393.765998875114
+}

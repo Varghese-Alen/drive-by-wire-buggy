@@ -1,0 +1,11 @@
+{
+ "pictures": 32,
+ "found": 22,
+ "scored": 22,
+ "median_abs_error_m": 0.0345,
+ "p90_abs_error_m": 0.4914000000000002,
+ "wrong_over_half_metre": 3,
+ "ms_per_picture": 55.98125000324217,
+ "offroad_pictures": 4,
+ "offroad_false_lanes": 0
+}

@@ -1,0 +1,57 @@
+{
+ "tuned_on": [
+  "0005"
+ ],
+ "scored_on": [
+  "0048",
+  "0052",
+  "0014",
+  "0059"
+ ],
+ "bands": [
+  {
+   "from_m": 0,
+   "to_m": 10,
+   "objects": 149,
+   "found": 123,
+   "median_error_m": 0.0,
+   "median_abs_error_m": 0.27,
+   "p90_abs_error_m": 1.43
+  },
+  {
+   "from_m": 10,
+   "to_m": 20,
+   "objects": 233,
+   "found": 213,
+   "median_error_m": 0.13,
+   "median_abs_error_m": 0.32,
+   "p90_abs_error_m": 2.06
+  },
+  {
+   "from_m": 20,
+   "to_m": 30,
+   "objects": 228,
+   "found": 162,
+   "median_error_m": 0.46,
+   "median_abs_error_m": 0.72,
+   "p90_abs_error_m": 2.63
+  },
+  {
+   "from_m": 30,
+   "to_m": 45,
+   "objects": 176,
+   "found": 130,
+   "median_error_m": 0.78,
+   "median_abs_error_m": 1.27,
+   "p90_abs_error_m": 3.17
+  }
+ ],
+ "ahead_within_20_m": {
+  "objects": 72,
+  "found": 72
+ },
+ "bias_m": 0.16,
+ "sd_per_m": 0.0181,
+ "sd0_m": 0.267,
+ "miss_rate": 0.042
+}

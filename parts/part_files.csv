@@ -1,0 +1,160 @@
+process,cad_name,file_name,volume_cm3,size_mm,bodies,flat,files
+cnc,AccelPedal_Al,AccelPedal_Al,91.0,20 x 64 x 250.0,1,,cad/parts/cnc/AccelPedal_Al.step cad/parts/cnc/AccelPedal_Al.stl
+cnc,BBW_BeltCover,BBW_BeltCover,35.2,22 x 114 x 64.0,1,,cad/parts/cnc/BBW_BeltCover.step cad/parts/cnc/BBW_BeltCover.stl
+cnc,BBW_ScrewHousing,BBW_ScrewHousing,113.0,160 x 40 x 40.0,1,,cad/parts/cnc/BBW_ScrewHousing.step cad/parts/cnc/BBW_ScrewHousing.stl
+cnc,BrakePedal_Al,BrakePedal_Al,91.0,20 x 64 x 250.0,1,,cad/parts/cnc/BrakePedal_Al.step cad/parts/cnc/BrakePedal_Al.stl
+cnc,GearboxCover,GearboxCover,628.5,304 x 82 x 306.0,1,,cad/parts/cnc/GearboxCover.step cad/parts/cnc/GearboxCover.stl
+cnc,GearboxHousing,GearboxHousing,952.6,304 x 92 x 343.0,1,,cad/parts/cnc/GearboxHousing.step cad/parts/cnc/GearboxHousing.stl
+cnc,Knuckle_7075_L,Knuckle_7075_L,279.3,143 x 82 x 148.0,1,,cad/parts/cnc/Knuckle_7075_L.step cad/parts/cnc/Knuckle_7075_L.stl
+cnc,Knuckle_7075_R,Knuckle_7075_R,279.3,143 x 82 x 148.0,1,,cad/parts/cnc/Knuckle_7075_R.step cad/parts/cnc/Knuckle_7075_R.stl
+cnc,RackHousing,RackHousing,284.7,68 x 366 x 77.9,1,,cad/parts/cnc/RackHousing.step cad/parts/cnc/RackHousing.stl
+cnc,RearUpright_7075_L,RearUpright_7075_L,422.4,88 x 44 x 195.0,1,,cad/parts/cnc/RearUpright_7075_L.step cad/parts/cnc/RearUpright_7075_L.stl
+cnc,RearUpright_7075_R,RearUpright_7075_R,422.4,88 x 44 x 195.0,1,,cad/parts/cnc/RearUpright_7075_R.step cad/parts/cnc/RearUpright_7075_R.stl
+gear,BBW_Pulley_24T_Screw,BBW_Pulley_24T_Screw,16.0,43 x 43 x 17.0,1,,cad/parts/gear/BBW_Pulley_24T_Screw.step cad/parts/gear/BBW_Pulley_24T_Screw.stl
+gear,BBW_Pulley_24T_Servo,BBW_Pulley_24T_Servo,15.3,43 x 43 x 17.0,1,,cad/parts/gear/BBW_Pulley_24T_Servo.step cad/parts/gear/BBW_Pulley_24T_Servo.stl
+gear,GearShaft_Input,GearShaft_Input,25.5,22 x 22 x 67.0,1,,cad/parts/gear/GearShaft_Input.step cad/parts/gear/GearShaft_Input.stl
+gear,GearShaft_Middle_20T,GearShaft_Middle_20T,97.3,55 x 55 x 89.8,1,,cad/parts/gear/GearShaft_Middle_20T.step cad/parts/gear/GearShaft_Middle_20T.stl
+gear,GearShaft_Output,GearShaft_Output,159.0,40 x 40 x 199.0,1,,cad/parts/gear/GearShaft_Output.step cad/parts/gear/GearShaft_Output.stl
+gear,Gear_Input_20T,Gear_Input_20T,36.7,55 x 55 x 24.0,1,,cad/parts/gear/Gear_Input_20T.step cad/parts/gear/Gear_Input_20T.stl
+gear,Gear_Middle_64T,Gear_Middle_64T,204.2,165 x 165 x 22.0,1,,cad/parts/gear/Gear_Middle_64T.step cad/parts/gear/Gear_Middle_64T.stl
+gear,Gear_Output_64T,Gear_Output_64T,255.7,165 x 165 x 30.0,1,,cad/parts/gear/Gear_Output_64T.step cad/parts/gear/Gear_Output_64T.stl
+gear,Pinion_20T,Pinion_20T,30.3,47 x 44 x 49.4,1,,cad/parts/gear/Pinion_20T.step cad/parts/gear/Pinion_20T.stl
+gear,Rack,Rack,190.9,25 x 25 x 416.1,1,,cad/parts/gear/Rack.step cad/parts/gear/Rack.stl
+gear,SBW_Pulley_20T,SBW_Pulley_20T,10.1,36 x 36 x 18.0,1,,cad/parts/gear/SBW_Pulley_20T.step cad/parts/gear/SBW_Pulley_20T.stl
+gear,SBW_Pulley_60T,SBW_Pulley_60T,92.8,100 x 100 x 18.0,1,,cad/parts/gear/SBW_Pulley_60T.step cad/parts/gear/SBW_Pulley_60T.stl
+laser,BBW_LostMotionLink,BBW_LostMotionLink,6.9,42 x 30 x 5.5,1,yes,cad/parts/laser/BBW_LostMotionLink.step cad/parts/laser/BBW_LostMotionLink.stl cad/parts/laser/BBW_LostMotionLink.dxf
+laser,Bracket_LF_L,Bracket_LF_L_1,7.3,71 x 39 x 4.0,1,yes,cad/parts/laser/Bracket_LF_L_1.step cad/parts/laser/Bracket_LF_L_1.stl cad/parts/laser/Bracket_LF_L_1.dxf
+laser,Bracket_LF_L,Bracket_LF_L_2,7.1,71 x 39 x 4.0,1,yes,cad/parts/laser/Bracket_LF_L_2.step cad/parts/laser/Bracket_LF_L_2.stl cad/parts/laser/Bracket_LF_L_2.dxf
+laser,Bracket_LF_R,Bracket_LF_R_1,7.3,71 x 39 x 4.0,1,yes,cad/parts/laser/Bracket_LF_R_1.step cad/parts/laser/Bracket_LF_R_1.stl cad/parts/laser/Bracket_LF_R_1.dxf
+laser,Bracket_LF_R,Bracket_LF_R_2,7.1,71 x 39 x 4.0,1,yes,cad/parts/laser/Bracket_LF_R_2.step cad/parts/laser/Bracket_LF_R_2.stl cad/parts/laser/Bracket_LF_R_2.dxf
+laser,Bracket_LIF_L,Bracket_LIF_L_1,4.9,40 x 44 x 4.0,1,yes,cad/parts/laser/Bracket_LIF_L_1.step cad/parts/laser/Bracket_LIF_L_1.stl cad/parts/laser/Bracket_LIF_L_1.dxf
+laser,Bracket_LIF_L,Bracket_LIF_L_2,4.4,40 x 44 x 4.0,1,yes,cad/parts/laser/Bracket_LIF_L_2.step cad/parts/laser/Bracket_LIF_L_2.stl cad/parts/laser/Bracket_LIF_L_2.dxf
+laser,Bracket_LIF_R,Bracket_LIF_R_1,4.9,40 x 44 x 4.0,1,yes,cad/parts/laser/Bracket_LIF_R_1.step cad/parts/laser/Bracket_LIF_R_1.stl cad/parts/laser/Bracket_LIF_R_1.dxf
+laser,Bracket_LIF_R,Bracket_LIF_R_2,4.4,40 x 44 x 4.0,1,yes,cad/parts/laser/Bracket_LIF_R_2.step cad/parts/laser/Bracket_LIF_R_2.stl cad/parts/laser/Bracket_LIF_R_2.dxf
+laser,Bracket_LIR_L,Bracket_LIR_L_1,11.1,89 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_LIR_L_1.step cad/parts/laser/Bracket_LIR_L_1.stl cad/parts/laser/Bracket_LIR_L_1.dxf
+laser,Bracket_LIR_L,Bracket_LIR_L_2,10.5,89 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_LIR_L_2.step cad/parts/laser/Bracket_LIR_L_2.stl cad/parts/laser/Bracket_LIR_L_2.dxf
+laser,Bracket_LIR_R,Bracket_LIR_R_1,11.1,89 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_LIR_R_1.step cad/parts/laser/Bracket_LIR_R_1.stl cad/parts/laser/Bracket_LIR_R_1.dxf
+laser,Bracket_LIR_R,Bracket_LIR_R_2,10.5,89 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_LIR_R_2.step cad/parts/laser/Bracket_LIR_R_2.stl cad/parts/laser/Bracket_LIR_R_2.dxf
+laser,Bracket_LR_L,Bracket_LR_L_1,8.8,80 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_LR_L_1.step cad/parts/laser/Bracket_LR_L_1.stl cad/parts/laser/Bracket_LR_L_1.dxf
+laser,Bracket_LR_L,Bracket_LR_L_2,8.1,80 x 39 x 4.0,1,yes,cad/parts/laser/Bracket_LR_L_2.step cad/parts/laser/Bracket_LR_L_2.stl cad/parts/laser/Bracket_LR_L_2.dxf
+laser,Bracket_LR_R,Bracket_LR_R_1,8.8,80 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_LR_R_1.step cad/parts/laser/Bracket_LR_R_1.stl cad/parts/laser/Bracket_LR_R_1.dxf
+laser,Bracket_LR_R,Bracket_LR_R_2,8.1,80 x 39 x 4.0,1,yes,cad/parts/laser/Bracket_LR_R_2.step cad/parts/laser/Bracket_LR_R_2.stl cad/parts/laser/Bracket_LR_R_2.dxf
+laser,Bracket_SU_L,Bracket_SU_L_1,8.5,77 x 39 x 4.0,1,yes,cad/parts/laser/Bracket_SU_L_1.step cad/parts/laser/Bracket_SU_L_1.stl cad/parts/laser/Bracket_SU_L_1.dxf
+laser,Bracket_SU_L,Bracket_SU_L_2,7.6,77 x 37 x 4.0,1,yes,cad/parts/laser/Bracket_SU_L_2.step cad/parts/laser/Bracket_SU_L_2.stl cad/parts/laser/Bracket_SU_L_2.dxf
+laser,Bracket_SU_L001,Bracket_SU_L001_1,11.7,97 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_SU_L001_1.step cad/parts/laser/Bracket_SU_L001_1.stl cad/parts/laser/Bracket_SU_L001_1.dxf
+laser,Bracket_SU_L001,Bracket_SU_L001_2,11.3,97 x 38 x 4.0,1,yes,cad/parts/laser/Bracket_SU_L001_2.step cad/parts/laser/Bracket_SU_L001_2.stl cad/parts/laser/Bracket_SU_L001_2.dxf
+laser,Bracket_SU_R,Bracket_SU_R_1,8.5,77 x 39 x 4.0,1,yes,cad/parts/laser/Bracket_SU_R_1.step cad/parts/laser/Bracket_SU_R_1.stl cad/parts/laser/Bracket_SU_R_1.dxf
+laser,Bracket_SU_R,Bracket_SU_R_2,7.6,77 x 37 x 4.0,1,yes,cad/parts/laser/Bracket_SU_R_2.step cad/parts/laser/Bracket_SU_R_2.stl cad/parts/laser/Bracket_SU_R_2.dxf
+laser,Bracket_SU_R001,Bracket_SU_R001_1,11.7,97 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_SU_R001_1.step cad/parts/laser/Bracket_SU_R001_1.stl cad/parts/laser/Bracket_SU_R001_1.dxf
+laser,Bracket_SU_R001,Bracket_SU_R001_2,11.3,97 x 38 x 4.0,1,yes,cad/parts/laser/Bracket_SU_R001_2.step cad/parts/laser/Bracket_SU_R001_2.stl cad/parts/laser/Bracket_SU_R001_2.dxf
+laser,Bracket_UF_L,Bracket_UF_L_1,6.2,40 x 56 x 4.0,1,yes,cad/parts/laser/Bracket_UF_L_1.step cad/parts/laser/Bracket_UF_L_1.stl cad/parts/laser/Bracket_UF_L_1.dxf
+laser,Bracket_UF_L,Bracket_UF_L_2,5.4,40 x 56 x 4.0,1,yes,cad/parts/laser/Bracket_UF_L_2.step cad/parts/laser/Bracket_UF_L_2.stl cad/parts/laser/Bracket_UF_L_2.dxf
+laser,Bracket_UF_R,Bracket_UF_R_1,6.2,40 x 56 x 4.0,1,yes,cad/parts/laser/Bracket_UF_R_1.step cad/parts/laser/Bracket_UF_R_1.stl cad/parts/laser/Bracket_UF_R_1.dxf
+laser,Bracket_UF_R,Bracket_UF_R_2,5.4,40 x 56 x 4.0,1,yes,cad/parts/laser/Bracket_UF_R_2.step cad/parts/laser/Bracket_UF_R_2.stl cad/parts/laser/Bracket_UF_R_2.dxf
+laser,Bracket_UI_L,Bracket_UI_L_1,7.4,65 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_UI_L_1.step cad/parts/laser/Bracket_UI_L_1.stl cad/parts/laser/Bracket_UI_L_1.dxf
+laser,Bracket_UI_L,Bracket_UI_L_2,6.9,65 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_UI_L_2.step cad/parts/laser/Bracket_UI_L_2.stl cad/parts/laser/Bracket_UI_L_2.dxf
+laser,Bracket_UI_R,Bracket_UI_R_1,7.4,65 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_UI_R_1.step cad/parts/laser/Bracket_UI_R_1.stl cad/parts/laser/Bracket_UI_R_1.dxf
+laser,Bracket_UI_R,Bracket_UI_R_2,6.9,65 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_UI_R_2.step cad/parts/laser/Bracket_UI_R_2.stl cad/parts/laser/Bracket_UI_R_2.dxf
+laser,Bracket_UR_L,Bracket_UR_L_1,7.9,69 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_UR_L_1.step cad/parts/laser/Bracket_UR_L_1.stl cad/parts/laser/Bracket_UR_L_1.dxf
+laser,Bracket_UR_L,Bracket_UR_L_2,6.8,69 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_UR_L_2.step cad/parts/laser/Bracket_UR_L_2.stl cad/parts/laser/Bracket_UR_L_2.dxf
+laser,Bracket_UR_R,Bracket_UR_R_1,7.9,69 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_UR_R_1.step cad/parts/laser/Bracket_UR_R_1.stl cad/parts/laser/Bracket_UR_R_1.dxf
+laser,Bracket_UR_R,Bracket_UR_R_2,6.8,69 x 40 x 4.0,1,yes,cad/parts/laser/Bracket_UR_R_2.step cad/parts/laser/Bracket_UR_R_2.stl cad/parts/laser/Bracket_UR_R_2.dxf
+laser,FrontDisc_160x4_L,FrontDisc_160x4_L,61.8,160 x 160 x 4.0,1,yes,cad/parts/laser/FrontDisc_160x4_L.step cad/parts/laser/FrontDisc_160x4_L.stl cad/parts/laser/FrontDisc_160x4_L.dxf
+laser,FrontDisc_160x4_R,FrontDisc_160x4_R,61.8,160 x 160 x 4.0,1,yes,cad/parts/laser/FrontDisc_160x4_R.step cad/parts/laser/FrontDisc_160x4_R.stl cad/parts/laser/FrontDisc_160x4_R.dxf
+laser,RearInboardDisc_180x4,RearInboardDisc_180x4,90.5,180 x 180 x 4.0,1,yes,cad/parts/laser/RearInboardDisc_180x4.step cad/parts/laser/RearInboardDisc_180x4.stl cad/parts/laser/RearInboardDisc_180x4.dxf
+laser,RearTowTab_8mm,RearTowTab_8mm,32.0,74 x 90 x 16.0,1,,cad/parts/laser/RearTowTab_8mm.step cad/parts/laser/RearTowTab_8mm.stl
+lathe,BBW_PushLink,BBW_PushLink,12.8,18 x 18 x 102.7,1,,cad/parts/lathe/BBW_PushLink.step cad/parts/lathe/BBW_PushLink.stl
+lathe,BBW_PushTube,BBW_PushTube,22.9,24 x 24 x 100.0,1,,cad/parts/lathe/BBW_PushTube.step cad/parts/lathe/BBW_PushTube.stl
+lathe,FrontHub_L,FrontHub_L,159.4,134 x 134 x 50.0,1,,cad/parts/lathe/FrontHub_L.step cad/parts/lathe/FrontHub_L.stl
+lathe,FrontHub_R,FrontHub_R,159.4,134 x 134 x 50.0,1,,cad/parts/lathe/FrontHub_R.step cad/parts/lathe/FrontHub_R.stl
+lathe,LowerColumn,LowerColumn,133.7,19 x 19 x 471.7,1,,cad/parts/lathe/LowerColumn.step cad/parts/lathe/LowerColumn.stl
+lathe,RearHub_L,RearHub_L,134.5,134 x 134 x 70.0,1,,cad/parts/lathe/RearHub_L.step cad/parts/lathe/RearHub_L.stl
+lathe,RearHub_R,RearHub_R,134.5,134 x 134 x 70.0,1,,cad/parts/lathe/RearHub_R.step cad/parts/lathe/RearHub_R.stl
+lathe,SBW_PulleySleeve,SBW_PulleySleeve,2.0,25 x 25 x 19.0,1,,cad/parts/lathe/SBW_PulleySleeve.step cad/parts/lathe/SBW_PulleySleeve.stl
+lathe,StubAxle_L,StubAxle_L,51.3,32 x 32 x 137.0,1,,cad/parts/lathe/StubAxle_L.step cad/parts/lathe/StubAxle_L.stl
+lathe,StubAxle_R,StubAxle_R,51.3,32 x 32 x 137.0,1,,cad/parts/lathe/StubAxle_R.step cad/parts/lathe/StubAxle_R.stl
+lathe,TieRod_L,TieRod_L,34.9,16 x 16 x 328.8,1,,cad/parts/lathe/TieRod_L.step cad/parts/lathe/TieRod_L.stl
+lathe,TieRod_R,TieRod_R,34.9,16 x 16 x 328.8,1,,cad/parts/lathe/TieRod_R.step cad/parts/lathe/TieRod_R.stl
+lathe,UpperColumn,UpperColumn,50.4,22 x 22 x 281.2,1,,cad/parts/lathe/UpperColumn.step cad/parts/lathe/UpperColumn.stl
+sheet,BatteryTray_Al,BatteryTray_Al,421.4,430 x 245 x 4.0,1,yes,cad/parts/sheet/BatteryTray_Al.step cad/parts/sheet/BatteryTray_Al.stl cad/parts/sheet/BatteryTray_Al.dxf
+sheet,Dashboard,Dashboard,76.6,380 x 103 x 2.0,1,yes,cad/parts/sheet/Dashboard.step cad/parts/sheet/Dashboard.stl cad/parts/sheet/Dashboard.dxf
+sheet,Firewall_Al_2mm,Firewall_Al_2mm,1722.6,855 x 1198 x 2.0,1,yes,cad/parts/sheet/Firewall_Al_2mm.step cad/parts/sheet/Firewall_Al_2mm.stl cad/parts/sheet/Firewall_Al_2mm.dxf
+sheet,RoofPanel_PP_5mm,RoofPanel_PP_5mm,1421.0,633 x 500 x 5.0,1,yes,cad/parts/sheet/RoofPanel_PP_5mm.step cad/parts/sheet/RoofPanel_PP_5mm.stl cad/parts/sheet/RoofPanel_PP_5mm.dxf
+sheet,SidePanel_PP_2mm_L,SidePanel_PP_2mm_L_1,338.3,941 x 369 x 2.0,1,yes,cad/parts/sheet/SidePanel_PP_2mm_L_1.step cad/parts/sheet/SidePanel_PP_2mm_L_1.stl cad/parts/sheet/SidePanel_PP_2mm_L_1.dxf
+sheet,SidePanel_PP_2mm_L,SidePanel_PP_2mm_L_2,305.4,941 x 329 x 2.0,1,yes,cad/parts/sheet/SidePanel_PP_2mm_L_2.step cad/parts/sheet/SidePanel_PP_2mm_L_2.stl cad/parts/sheet/SidePanel_PP_2mm_L_2.dxf
+sheet,SidePanel_PP_2mm_R,SidePanel_PP_2mm_R_1,338.3,941 x 369 x 2.0,1,yes,cad/parts/sheet/SidePanel_PP_2mm_R_1.step cad/parts/sheet/SidePanel_PP_2mm_R_1.stl cad/parts/sheet/SidePanel_PP_2mm_R_1.dxf
+sheet,SidePanel_PP_2mm_R,SidePanel_PP_2mm_R_2,305.4,941 x 329 x 2.0,1,yes,cad/parts/sheet/SidePanel_PP_2mm_R_2.step cad/parts/sheet/SidePanel_PP_2mm_R_2.stl cad/parts/sheet/SidePanel_PP_2mm_R_2.dxf
+sheet,SkidPlate_Al_3mm,SkidPlate_Al_3mm,1139.9,750 x 524 x 3.0,1,yes,cad/parts/sheet/SkidPlate_Al_3mm.step cad/parts/sheet/SkidPlate_Al_3mm.stl cad/parts/sheet/SkidPlate_Al_3mm.dxf
+tube,ALC,ALC,80.5,32 x 32 x 524.0,1,,cad/parts/tube/ALC.step cad/parts/tube/ALC.stl
+tube,BELT,BELT,73.9,25 x 25 x 806.8,2,,cad/parts/tube/BELT.step cad/parts/tube/BELT.stl
+tube,BLC,BLC,76.8,32 x 32 x 500.0,1,,cad/parts/tube/BLC.step cad/parts/tube/BLC.stl
+tube,CLC,CLC,70.1,32 x 32 x 460.0,1,,cad/parts/tube/CLC.step cad/parts/tube/CLC.stl
+tube,DASHX,DASHX,96.5,32 x 32 x 641.0,1,,cad/parts/tube/DASHX.step cad/parts/tube/DASHX.stl
+tube,ELC,ELC,51.6,32 x 32 x 340.0,1,,cad/parts/tube/ELC.step cad/parts/tube/ELC.stl
+tube,FABLOW_L,FABLOW_L,101.7,25 x 25 x 675.8,1,,cad/parts/tube/FABLOW_L.step cad/parts/tube/FABLOW_L.stl
+tube,FABLOW_R,FABLOW_R,101.7,25 x 25 x 675.8,1,,cad/parts/tube/FABLOW_R.step cad/parts/tube/FABLOW_R.stl
+tube,FABMID_L,FABMID_L,59.1,25 x 25 x 641.3,1,,cad/parts/tube/FABMID_L.step cad/parts/tube/FABMID_L.stl
+tube,FABMID_R,FABMID_R,59.1,25 x 25 x 641.3,1,,cad/parts/tube/FABMID_R.step cad/parts/tube/FABMID_R.stl
+tube,FABUP_L,FABUP_L,89.2,25 x 25 x 959.9,1,,cad/parts/tube/FABUP_L.step cad/parts/tube/FABUP_L.stl
+tube,FABUP_R,FABUP_R,89.2,25 x 25 x 959.9,1,,cad/parts/tube/FABUP_R.step cad/parts/tube/FABUP_R.stl
+tube,FABV_L,FABV_L,33.8,25 x 25 x 360.8,1,,cad/parts/tube/FABV_L.step cad/parts/tube/FABV_L.stl
+tube,FABV_R,FABV_R,33.8,25 x 25 x 360.8,1,,cad/parts/tube/FABV_R.step cad/parts/tube/FABV_R.stl
+tube,FBMLOW_L,FBMLOW_L,71.1,32 x 32 x 457.7,1,,cad/parts/tube/FBMLOW_L.step cad/parts/tube/FBMLOW_L.stl
+tube,FBMLOW_R,FBMLOW_R,71.1,32 x 32 x 457.7,1,,cad/parts/tube/FBMLOW_R.step cad/parts/tube/FBMLOW_R.stl
+tube,FBMUP_L,FBMUP_L,130.7,32 x 32 x 845.3,1,,cad/parts/tube/FBMUP_L.step cad/parts/tube/FBMUP_L.stl
+tube,FBMUP_R,FBMUP_R,130.7,32 x 32 x 845.3,1,,cad/parts/tube/FBMUP_R.step cad/parts/tube/FBMUP_R.stl
+tube,FLC,FLC,76.6,32 x 32 x 500.0,1,,cad/parts/tube/FLC.step cad/parts/tube/FLC.stl
+tube,FMID_L,FMID_L,73.5,25 x 25 x 489.4,1,,cad/parts/tube/FMID_L.step cad/parts/tube/FMID_L.stl
+tube,FMID_R,FMID_R,73.5,25 x 25 x 489.4,1,,cad/parts/tube/FMID_R.step cad/parts/tube/FMID_R.stl
+tube,FMV_L,FMV_L,36.9,25 x 25 x 252.4,1,,cad/parts/tube/FMV_L.step cad/parts/tube/FMV_L.stl
+tube,FMV_R,FMV_R,36.9,25 x 25 x 252.4,1,,cad/parts/tube/FMV_R.step cad/parts/tube/FMV_R.stl
+tube,FTOWX,FTOWX,30.4,25 x 25 x 340.0,1,,cad/parts/tube/FTOWX.step cad/parts/tube/FTOWX.stl
+tube,GBX1,GBX1,39.6,25 x 25 x 435.4,1,,cad/parts/tube/GBX1.step cad/parts/tube/GBX1.stl
+tube,GBX2,GBX2,34.4,25 x 25 x 380.2,1,,cad/parts/tube/GBX2.step cad/parts/tube/GBX2.stl
+tube,GLC,GLC,53.0,32 x 32 x 340.0,1,,cad/parts/tube/GLC.step cad/parts/tube/GLC.stl
+tube,LDB,LDB,112.1,25 x 25 x 1197.8,1,,cad/parts/tube/LDB.step cad/parts/tube/LDB.stl
+tube,LFS_L,LFS_L,182.4,104 x 75 x 1184.4,1,,cad/parts/tube/LFS_L.step cad/parts/tube/LFS_L.stl
+tube,LFS_R,LFS_R,182.4,104 x 75 x 1184.4,1,,cad/parts/tube/LFS_R.step cad/parts/tube/LFS_R.stl
+tube,NOSE_L,NOSE_L,39.3,25 x 25 x 436.5,1,,cad/parts/tube/NOSE_L.step cad/parts/tube/NOSE_L.stl
+tube,NOSE_R,NOSE_R,39.3,25 x 25 x 436.5,1,,cad/parts/tube/NOSE_R.step cad/parts/tube/NOSE_R.stl
+tube,RACKX,RACKX,35.3,25 x 25 x 390.6,1,,cad/parts/tube/RACKX.step cad/parts/tube/RACKX.stl
+tube,RDIAG1_L,RDIAG1_L,69.3,25 x 25 x 469.6,1,,cad/parts/tube/RDIAG1_L.step cad/parts/tube/RDIAG1_L.stl
+tube,RDIAG1_R,RDIAG1_R,69.3,25 x 25 x 469.6,1,,cad/parts/tube/RDIAG1_R.step cad/parts/tube/RDIAG1_R.stl
+tube,RHOD,RHOD,62.9,25 x 25 x 682.8,1,,cad/parts/tube/RHOD.step cad/parts/tube/RHOD.stl
+tube,RHO_L,RHO_L,94.8,32 x 32 x 618.4,1,,cad/parts/tube/RHO_L.step cad/parts/tube/RHO_L.stl
+tube,RHO_R,RHO_R,94.8,32 x 32 x 618.4,1,,cad/parts/tube/RHO_R.step cad/parts/tube/RHO_R.stl
+tube,RLC,RLC,36.3,25 x 25 x 400.0,1,,cad/parts/tube/RLC.step cad/parts/tube/RLC.stl
+tube,RMID_L,RMID_L,133.9,25 x 25 x 653.4,1,,cad/parts/tube/RMID_L.step cad/parts/tube/RMID_L.stl
+tube,RMID_R,RMID_R,133.9,25 x 25 x 653.4,1,,cad/parts/tube/RMID_R.step cad/parts/tube/RMID_R.stl
+tube,RRH_L,RRH_L,279.5,56 x 431 x 1139.0,1,,cad/parts/tube/RRH_L.step cad/parts/tube/RRH_L.stl
+tube,RRH_R,RRH_R,279.5,56 x 431 x 1139.0,1,,cad/parts/tube/RRH_R.step cad/parts/tube/RRH_R.stl
+tube,RSV1_L,RSV1_L,37.5,25 x 25 x 266.8,1,,cad/parts/tube/RSV1_L.step cad/parts/tube/RSV1_L.stl
+tube,RSV1_R,RSV1_R,37.5,25 x 25 x 266.8,1,,cad/parts/tube/RSV1_R.step cad/parts/tube/RSV1_R.stl
+tube,RSV2_L,RSV2_L,15.6,25 x 25 x 119.4,1,,cad/parts/tube/RSV2_L.step cad/parts/tube/RSV2_L.stl
+tube,RSV2_R,RSV2_R,15.6,25 x 25 x 119.4,1,,cad/parts/tube/RSV2_R.step cad/parts/tube/RSV2_R.stl
+tube,RSX,RSX,96.8,25 x 25 x 646.5,1,,cad/parts/tube/RSX.step cad/parts/tube/RSX.stl
+tube,RXD,RXD,45.5,25 x 25 x 520.6,1,,cad/parts/tube/RXD.step cad/parts/tube/RXD.stl
+tube,SHKV1_L,SHKV1_L,34.6,25 x 25 x 175.2,1,,cad/parts/tube/SHKV1_L.step cad/parts/tube/SHKV1_L.stl
+tube,SHKV1_R,SHKV1_R,34.6,25 x 25 x 175.2,1,,cad/parts/tube/SHKV1_R.step cad/parts/tube/SHKV1_R.stl
+tube,SHKV2_L,SHKV2_L,50.3,25 x 25 x 248.6,1,,cad/parts/tube/SHKV2_L.step cad/parts/tube/SHKV2_L.stl
+tube,SHKV2_R,SHKV2_R,50.3,25 x 25 x 248.6,1,,cad/parts/tube/SHKV2_R.step cad/parts/tube/SHKV2_R.stl
+tube,SHKX,SHKX,68.7,25 x 25 x 454.3,1,,cad/parts/tube/SHKX.step cad/parts/tube/SHKX.stl
+tube,SIDEV1_L,SIDEV1_L,45.0,25 x 25 x 490.9,1,,cad/parts/tube/SIDEV1_L.step cad/parts/tube/SIDEV1_L.stl
+tube,SIDEV1_R,SIDEV1_R,45.0,25 x 25 x 490.9,1,,cad/parts/tube/SIDEV1_R.step cad/parts/tube/SIDEV1_R.stl
+tube,SIDEV2_L,SIDEV2_L,55.4,25 x 25 x 610.2,1,,cad/parts/tube/SIDEV2_L.step cad/parts/tube/SIDEV2_L.stl
+tube,SIDEV2_R,SIDEV2_R,55.4,25 x 25 x 610.2,1,,cad/parts/tube/SIDEV2_R.step cad/parts/tube/SIDEV2_R.stl
+tube,SIM_L,SIM_L,197.2,139 x 32 x 1293.3,1,,cad/parts/tube/SIM_L.step cad/parts/tube/SIM_L.stl
+tube,SIM_R,SIM_R,197.2,139 x 32 x 1293.3,1,,cad/parts/tube/SIM_R.step cad/parts/tube/SIM_R.stl
+tube,TLC,TLC,32.1,25 x 25 x 352.0,1,,cad/parts/tube/TLC.step cad/parts/tube/TLC.stl
+tube,UST1,UST1,46.6,25 x 25 x 499.1,1,,cad/parts/tube/UST1.step cad/parts/tube/UST1.stl
+tube,UST2,UST2,46.1,25 x 25 x 493.3,1,,cad/parts/tube/UST2.step cad/parts/tube/UST2.stl
+weld,ASAL_TSAL_Cage,ASAL_TSAL_Cage,87.3,114 x 260 x 87.5,1,,cad/parts/weld/ASAL_TSAL_Cage.step cad/parts/weld/ASAL_TSAL_Cage.stl
+weld,FrontTowBar,FrontTowBar,175.9,78 x 288 x 28.0,1,,cad/parts/weld/FrontTowBar.step cad/parts/weld/FrontTowBar.stl
+weld,H_Arm_L,H_Arm_L,300.6,384 x 302 x 114.0,2,,cad/parts/weld/H_Arm_L.step cad/parts/weld/H_Arm_L.stl
+weld,H_Arm_R,H_Arm_R,300.6,384 x 302 x 114.0,2,,cad/parts/weld/H_Arm_R.step cad/parts/weld/H_Arm_R.stl
+weld,LowerArm_L,LowerArm_L,172.3,294 x 381 x 129.0,1,,cad/parts/weld/LowerArm_L.step cad/parts/weld/LowerArm_L.stl
+weld,LowerArm_R,LowerArm_R,172.3,294 x 381 x 129.0,1,,cad/parts/weld/LowerArm_R.step cad/parts/weld/LowerArm_R.stl
+weld,UpperArm_L,UpperArm_L,171.2,259 x 327 x 114.7,2,,cad/parts/weld/UpperArm_L.step cad/parts/weld/UpperArm_L.stl
+weld,UpperArm_R,UpperArm_R,171.2,259 x 327 x 114.7,2,,cad/parts/weld/UpperArm_R.step cad/parts/weld/UpperArm_R.stl
+weld,UpperLink_L,UpperLink_L,65.9,30 x 308 x 104.5,1,,cad/parts/weld/UpperLink_L.step cad/parts/weld/UpperLink_L.stl
+weld,UpperLink_R,UpperLink_R,65.9,30 x 308 x 104.5,1,,cad/parts/weld/UpperLink_R.step cad/parts/weld/UpperLink_R.stl

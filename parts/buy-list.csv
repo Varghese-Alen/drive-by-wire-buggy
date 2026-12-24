@@ -1,0 +1,59 @@
+type,part,specification,qty,check_before_buying
+Bearings and joints,Deep groove bearing 6004-2RS,20 x 42 x 12 mm,4,"Front hubs, two per wheel"
+Bearings and joints,"Sealed ball bearing, 6006 class",30 x 55 x 13 mm,4,Rear uprights. Confirm against the hub you turn
+Bearings and joints,Deep groove bearing 6805-2RS,25 x 37 x 7 mm,2,Steering belt pulley
+Bearings and joints,Angular contact bearing 7001,12 x 28 x 8 mm,2,"Ball screw, fitted back to back"
+Bearings and joints,Gearbox bearings,25 x 47 mm (2 off) and 35 x 62 mm (2 off),4,Two shafts. Pick the exact series with the shaft drawing
+Bearings and joints,Spherical plain bearing GE12,"12 mm bore, 22 mm outside",4,Front ball joints. Highest load 4.3 kN
+Bearings and joints,"Flanged plain bush, 10 x 12 mm","Nylon-based or bronze, two per pivot",32,Arm pivots. Not polyurethane: it doubles compliance steer
+Bearings and joints,"Rod end, M12 male, high strength","4 left thread, 4 right thread",8,Rear links and tie rods. Ask for the static load rating in writing
+Suspension and wheels,"Air shock, 420 mm eye to eye, 119 mm travel",Adjustable air pressure and damping,4,Same on all corners. A used pair must be rebuilt
+Suspension and wheels,ATV tyre,23 x 7-10,4,Check the load index: at least 200 kg
+Suspension and wheels,"ATV rim, 10 inch aluminium","4 studs, 110 mm circle",4,Measure the offset before machining the hubs
+Suspension and wheels,Half shaft with constant velocity joints,"From an ATV or a small car, 440 mm between joints",2,Must allow 175 mm of wheel travel
+By-wire actuators,"Integrated servo motor, 60 mm frame","400 W, 48 V, 1.27 Nm rated, 3.8 Nm peak, step and direction input, alarm output",2,"One for steering, one for the brake. The drive must allow a torque and speed limit"
+By-wire actuators,"Planetary gearbox, 60 mm frame","10:1, 14 mm shaft, play under 15 arcmin",1,Steering
+By-wire actuators,Electromagnetic clutch,"24 V, 45 Nm, 22 mm bore, open with no power",1,Must release within 15 ms. Measure it
+By-wire actuators,Timing belt HTD 375-5M-15,"75 teeth, 15 mm wide",1,"Steering, 3:1"
+By-wire actuators,Timing belt HTD 240-5M-15,"48 teeth, 15 mm wide",1,"Brake, 1:1"
+By-wire actuators,Ball screw and nut SFU1610,"16 mm, 10 mm lead, 175 mm long",1,The 10 mm lead is needed for speed
+By-wire actuators,"Universal joint, 19 mm bore",,2,Steering column. Set them in phase
+Brakes,Two-piston motorcycle caliper,4.0 Nm per bar per wheel at the front,3,"Two front, one inboard rear. Check the piston area"
+Brakes,Tandem master cylinder,"20.6 mm bore, two circuits, with reservoir",1,
+Brakes,Adjustable rear pressure valve,Cuts pressure to 58% or lower,1,Do not leave it out: the rear wheels lock first without it
+Brakes,Pressure sensor,"0-100 bar, 0.5-4.5 V, M10 x 1",2,One per circuit
+Brakes,"Steel brake line, hoses, fittings, DOT 4 fluid","4.75 mm line, 3 flexible hoses",1,Set
+Electric drive,Traction motor,"48 V permanent magnet, 45 Nm peak, 7.5 kW peak",1,Must fit 164 mm diameter by 121 mm long
+Electric drive,Motor controller,"48 V, 200 A, field oriented, 0-5 V throttle, CAN",1,
+Electric drive,Battery pack with management system,"16 cells LFP, 51.2 V, 60 Ah, 180 A continuous",1,Get the discharge rating in writing
+Electric drive,"Contactor, precharge resistor, main fuse","200 A at 60 V DC, 175 A fuse",1,Set. Contactor needs a feedback contact
+Computers and sensors,Main computer,"Jetson class, 60 TOPS or more",1,Runs the camera software
+Computers and sensors,Low-level controller,Teensy 4.1,1,Runs the safety core
+Computers and sensors,Stereo camera,"Global shutter, 75 mm base or wider",1,A wider base reads distance better
+Computers and sensors,"Radar, 77 GHz, CAN",50 m,1,Optional
+Computers and sensors,"GNSS receiver with RTK, and antenna",Centimetre class,1,
+Computers and sensors,Inertial sensor,"9 axis, 100 Hz",1,
+Computers and sensors,Column angle sensor,"Two separate outputs, 0.5-4.5 V, 22 mm bore",1,Two outputs are essential
+Computers and sensors,Rod position sensor,"50 mm, 0.5-4.5 V",1,Brake servo
+Computers and sensors,Hall sensor for wheel speed,5-24 V,1,With a 24-tooth ring
+Wiring,"DC converter, 48 V regulated","600 W, isolated",1,Feeds both servos
+Wiring,"DC converter, 24 V, and 24 to 5 V","240 W isolated, 5 V 10 A",1,Set. Connect before the contactor
+Wiring,"CAN transceiver, 3.3 V",SN65HVD230 type,2,
+Wiring,"Kill switch, latching",,2,"One in the cockpit, one outside on the right"
+Wiring,"Safety relay, key switch, mode switch",24 V,1,Set
+Wiring,Lamps,"Blue auto, red traction live, brake, reverse with buzzer",1,Set
+Wiring,"Cable, sealed connectors, fuses, sleeve","35 mm2 traction, 0.5-2.5 mm2 signal",1,Set. Lengths in chapter 7
+Cockpit and safety,Bucket seat,Fixed back,1,
+Cockpit and safety,"Harness, 5 point","50 mm, in date",1,
+Cockpit and safety,Fire extinguisher,2 kg dry powder,2,"One in the car, one with the crew"
+Cockpit and safety,Steering wheel,270 mm,1,
+Cockpit and safety,"Helmet, neck collar, gloves, boots",Rated gear,1,"Set, in the size of the driver"
+Fasteners,"Bolt M10, class 10.9, plain shank, with all-metal lock nut",About 75 mm. Measure the grip length in CAD,26,"Arm pivots, links and shocks. No thread inside the bracket"
+Fasteners,"Bolt M10, class 10.9, short",,20,"Calipers, gearbox and motor mounts"
+Fasteners,"Bolts M5, M6 and M8, P-clips, rivets",,1,Assortment
+Raw material,"Tube AISI 4130, 31.75 x 1.65 mm",16 m,1,Ask for the mill certificate
+Raw material,"Tube AISI 4130, 31.75 x 2.41 mm",3.5 m,1,Rear hoop
+Raw material,"Tube AISI 4130, 25.4 x 1.25 mm",18 m,1,
+Raw material,"Tube AISI 4130, 25.4 x 2.11 mm",7 m,1,
+Raw material,"Tube AISI 4130, 25.4 x 3.05 mm",5 m,1,Shock towers and H-arm legs
+Raw material,"Tube AISI 4130, 22 x 1.65 mm",14 m,1,Arms and links

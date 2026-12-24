@@ -1,0 +1,8 @@
+case,max_displacement_mm,max_stress_MPa,safety_factor_on_435MPa,tube,location_xyz_mm,elements,elements_over_yield
+front,1.22,141,3.09,FABMID_R,101 -325 667,3087,0
+rear,3.78,218,2.0,SHKV1_L,1400 234 512,3087,0
+side,15.0,368,1.18,SIM_L,757 383 690,3087,0
+roll,7.26,359,1.21,RRH_L,439 264 305,3087,0
+torsion,0.9,37,11.76,SIM_L,1435 238 690,3087,0
+bump3g,2.68,128,3.39,SIM_L,1435 238 690,3087,0
+bump3g_rear,2.05,306,1.42,FABMID_L,101 325 667,3087,0

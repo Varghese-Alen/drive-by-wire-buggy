@@ -1,0 +1,8 @@
+﻿overlap_cm3,group_a,part_a,group_b,part_b
+4.0,_08_Steering_SBW,LowerColumn,_08_Steering_SBW,Pinion_20T
+9.8,_09_Cockpit,Seat,_09_Cockpit,Harness_5pt
+7.6,_07_Powertrain,GearShaft_Input,_07_Powertrain,Motor_PMSM_48V
+1.2,_03_FrontSuspension,Knuckle_7075_L,_08_Steering_SBW,TieRod_L
+0.4,_01_RollCage,LFS_L,_02_Panels,SidePanel_PP_2mm_L
+1.2,_03_FrontSuspension,Knuckle_7075_R,_08_Steering_SBW,TieRod_R
+0.4,_01_RollCage,LFS_R,_02_Panels,SidePanel_PP_2mm_R

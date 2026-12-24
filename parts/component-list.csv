@@ -1,0 +1,183 @@
+system,component,specification,qty,total_mass_kg,cad_model,cad_name,x_mm,y_mm,z_mm
+1 Frame,Firewall aluminium 2mm,,1,4.651,Designed here,Firewall_Al_2mm,318,0,882
+1 Frame,Frame tube RRH,"AISI 4130 tube 31.75 x 2.41 mm, 1291 mm, 2 bends",2,4.388,Designed here,RRH,336,360,888
+1 Frame,Frame tube SIM,"AISI 4130 tube 31.75 x 1.65 mm, 1333 mm, 1 bends",2,3.096,Designed here,SIM,1014,330,690
+1 Frame,Skid plate aluminium 3mm,,1,3.078,Designed here,SkidPlate_Al_3mm,807,0,252
+1 Frame,Frame tube LFS,"AISI 4130 tube 31.75 x 1.65 mm, 1221 mm, 1 bends",2,2.864,Designed here,LFS,1035,238,263
+1 Frame,Frame tube RMID,"AISI 4130 tube 25.4 x 3.05 mm, 688 mm",2,2.102,Designed here,RMID,95,245,405
+1 Frame,Frame tube FBMUP,"AISI 4130 tube 31.75 x 1.65 mm, 877 mm",2,2.052,Designed here,FBMUP,991,286,1082
+1 Frame,Frame tube FABLOW,"AISI 4130 tube 25.4 x 2.11 mm, 701 mm",2,1.596,Designed here,FABLOW,101,218,290
+1 Frame,Frame tube RHO,"AISI 4130 tube 31.75 x 1.65 mm, 650 mm",2,1.488,Designed here,RHO,546,240,1480
+1 Frame,Frame tube FABUP,"AISI 4130 tube 25.4 x 1.25 mm, 985 mm",2,1.4,Designed here,FABUP,-4,224,1052
+1 Frame,Front tow bar,,1,1.381,Designed here,FrontTowBar,1690,0,506
+1 Frame,Roof panel polypropylene 5mm,,1,1.35,Designed here,RoofPanel_PP_5mm,537,0,1494
+1 Frame,Side panel polypropylene 2mm,,2,1.224,Designed here,SidePanel_PP_2mm,787,342,478
+1 Frame,Frame tube FMID,"AISI 4130 tube 25.4 x 2.11 mm, 524 mm",2,1.154,Designed here,FMID,1393,236,506
+1 Frame,Frame tube FBMLOW,"AISI 4130 tube 31.75 x 1.65 mm, 489 mm",2,1.118,Designed here,FBMLOW,1155,295,466
+1 Frame,Frame tube RDIAG1,"AISI 4130 tube 25.4 x 2.11 mm, 499 mm",2,1.088,Designed here,RDIAG1,200,327,540
+1 Frame,Frame tube FABMID,"AISI 4130 tube 25.4 x 1.25 mm, 670 mm",2,0.928,Designed here,FABMID,68,313,665
+1 Frame,Frame tube LDB,"AISI 4130 tube 25.4 x 1.25 mm, 1242 mm",1,0.88,Designed here,LDB,336,7,887
+1 Frame,Frame tube SIDEV2,"AISI 4130 tube 25.4 x 1.25 mm, 659 mm",2,0.87,Designed here,SIDEV2,962,318,471
+1 Frame,Frame tube SHKV2,"AISI 4130 tube 25.4 x 3.05 mm, 284 mm",2,0.79,Designed here,SHKV2,1400,222,380
+1 Frame,Frame tube RSX,"AISI 4130 tube 25.4 x 2.11 mm, 672 mm",1,0.76,Designed here,RSX,95,0,667
+1 Frame,Frame tube DASHX,"AISI 4130 tube 31.75 x 1.65 mm, 673 mm",1,0.758,Designed here,DASHX,1080,0,830
+1 Frame,Frame tube SIDEV1,"AISI 4130 tube 25.4 x 1.25 mm, 539 mm",2,0.706,Designed here,SIDEV1,598,324,498
+1 Frame,Frame tube ALC,"AISI 4130 tube 31.75 x 1.65 mm, 556 mm",1,0.632,Designed here,ALC,440,0,300
+1 Frame,Frame tube NOSE,"AISI 4130 tube 25.4 x 1.25 mm, 462 mm",2,0.618,Designed here,NOSE,1630,170,472
+1 Frame,Frame tube BLC,"AISI 4130 tube 31.75 x 1.65 mm, 532 mm",1,0.602,Designed here,BLC,232,0,1480
+1 Frame,Frame tube FLC,"AISI 4130 tube 31.75 x 1.65 mm, 532 mm",1,0.601,Designed here,FLC,1180,0,244
+1 Frame,Frame tube RSV1,"AISI 4130 tube 25.4 x 2.11 mm, 292 mm",2,0.59,Designed here,RSV1,45,271,536
+1 Frame,Frame tube BELT,"AISI 4130 tube 25.4 x 1.25 mm, 851 mm",1,0.58,Designed here,BELT,334,0,900
+1 Frame,Frame tube FMV,"AISI 4130 tube 25.4 x 2.11 mm, 287 mm",2,0.58,Designed here,FMV,1285,249,378
+1 Frame,Frame tube CLC,"AISI 4130 tube 31.75 x 1.65 mm, 492 mm",1,0.55,Designed here,CLC,850,0,1480
+1 Frame,Frame tube SHKV1,"AISI 4130 tube 25.4 x 3.05 mm, 210 mm",2,0.544,Designed here,SHKV1,1400,242,596
+1 Frame,Frame tube SHKX,"AISI 4130 tube 25.4 x 2.11 mm, 499 mm",1,0.539,Designed here,SHKX,1440,0,690
+1 Frame,Frame tube FABV,"AISI 4130 tube 25.4 x 1.25 mm, 386 mm",2,0.532,Designed here,FABV,-230,188,458
+1 Frame,Frame tube RHOD,"AISI 4130 tube 25.4 x 1.25 mm, 727 mm",1,0.494,Designed here,RHOD,542,8,1480
+1 Frame,Frame tube GLC,"AISI 4130 tube 31.75 x 1.65 mm, 372 mm",1,0.416,Designed here,GLC,1640,0,690
+1 Frame,Frame tube ELC,"AISI 4130 tube 31.75 x 1.65 mm, 372 mm",1,0.405,Designed here,ELC,1620,0,254
+1 Frame,Frame tube UST1,"AISI 4130 tube 25.4 x 1.25 mm, 544 mm",1,0.366,Designed here,UST1,620,0,286
+1 Frame,Frame tube UST2,"AISI 4130 tube 25.4 x 1.25 mm, 538 mm",1,0.362,Designed here,UST2,800,0,273
+1 Frame,Frame tube RXD,"AISI 4130 tube 25.4 x 1.25 mm, 546 mm",1,0.357,Designed here,RXD,-230,12,460
+1 Frame,Frame tube GBX1,"AISI 4130 tube 25.4 x 1.25 mm, 461 mm",1,0.311,Designed here,GBX1,95,0,290
+1 Frame,Frame tube RLC,"AISI 4130 tube 25.4 x 1.25 mm, 425 mm",1,0.285,Designed here,RLC,-230,0,640
+1 Frame,Frame tube RACKX,"AISI 4130 tube 25.4 x 1.25 mm, 416 mm",1,0.277,Designed here,RACKX,1540,0,506
+1 Frame,Frame tube GBX2,"AISI 4130 tube 25.4 x 1.25 mm, 406 mm",1,0.27,Designed here,GBX2,-120,0,283
+1 Frame,Frame tube TLC,"AISI 4130 tube 25.4 x 1.25 mm, 377 mm",1,0.252,Designed here,TLC,-230,0,280
+1 Frame,Rear tow tab 8mm,,1,0.251,Designed here,RearTowTab_8mm,-268,0,274
+1 Frame,Frame tube RSV2,"AISI 4130 tube 25.4 x 2.11 mm, 145 mm",2,0.244,Designed here,RSV2,45,224,347
+1 Frame,Frame tube FTOWX,"AISI 4130 tube 25.4 x 1.25 mm, 365 mm",1,0.239,Designed here,FTOWX,1632,0,506
+2 Suspension,Front tyre,,2,10.4,Space block for a bought part,Tyre_F,1448,644,285
+2 Suspension,Rear tyre,,2,10.4,Space block for a bought part,Tyre_R,0,619,285
+2 Suspension,H-arm,,2,4.718,Designed here,H_Arm,7,404,247
+2 Suspension,Front rim,,2,4.2,Space block for a bought part,Rim_F,1448,641,285
+2 Suspension,Rear rim,,2,4.2,Space block for a bought part,Rim_R,0,616,285
+2 Suspension,Lower arm,,2,2.704,Designed here,LowerArm,1458,339,263
+2 Suspension,Upper arm,,2,2.688,Designed here,UpperArm,1435,346,434
+2 Suspension,Front air shock,,2,2.5,Space block for a bought part,AirShock_F,1440,340,620
+2 Suspension,Rear air shock,,2,2.5,Space block for a bought part,AirShock_R,95,375,456
+2 Suspension,Rear upright 7075,,2,2.374,Designed here,RearUpright_7075,-2,549,279
+2 Suspension,Rear hub,,2,2.112,Designed here,RearHub,0,589,285
+2 Suspension,Knuckle 7075,,2,1.57,Designed here,Knuckle_7075,1456,538,291
+2 Suspension,Upper link,,2,1.034,Designed here,UpperLink,-20,395,408
+2 Suspension,Front hub,,2,0.896,Designed here,FrontHub,1448,606,285
+2 Suspension,Stub axle,,2,0.804,Designed here,StubAxle,1448,582,285
+2 Suspension,Bracket for suspension point SU,,2,0.36,Designed here,Bracket_SU,95,319,622
+2 Suspension,Bracket for suspension point LIR,,2,0.34,Designed here,Bracket_LIR,-171,230,286
+2 Suspension,Bracket for suspension point LR,,2,0.266,Designed here,Bracket_LR,1329,205,284
+2 Suspension,Bracket for suspension point SU,,2,0.252,Designed here,Bracket_SU,1441,254,724
+2 Suspension,Bracket for suspension point UR,,2,0.23,Designed here,Bracket_UR,1328,230,484
+2 Suspension,Bracket for suspension point LF,,2,0.226,Designed here,Bracket_LF,1580,189,287
+2 Suspension,Bracket for suspension point UI,,2,0.226,Designed here,Bracket_UI,-21,246,431
+2 Suspension,Bracket for suspension point UF,,2,0.182,Designed here,Bracket_UF,1547,208,482
+2 Suspension,Bracket for suspension point LIF,,2,0.146,Designed here,Bracket_LIF,168,253,291
+3 Steer-by-wire,Rack housing,,1,1.9,Designed here,RackHousing,1542,0,394
+3 Steer-by-wire,Steering rack,,1,1.498,Designed here,Rack,1539,0,391
+3 Steer-by-wire,Steering wheel,,1,1.3,Shape of a bought part,SteeringWheel,955,0,858
+3 Steer-by-wire,Lower column,,1,1.05,Designed here,LowerColumn,1378,0,566
+3 Steer-by-wire,Steering servo: stator iron,,1,0.564,Typical inside of a bought unit,SBW_Servo_StatorIron,1254,66,636
+3 Steer-by-wire,Tie rod,,2,0.548,Designed here,TieRod,1540,366,346
+3 Steer-by-wire,Steering clutch: magnet,,1,0.532,Typical inside of a bought unit,SBW_Clutch_Magnet,1145,0,751
+3 Steer-by-wire,Upper column,,1,0.395,Designed here,UpperColumn,1078,0,789
+3 Steer-by-wire,Steering servo: housing,,1,0.391,Typical inside of a bought unit,SBW_Servo_Housing,1249,66,639
+3 Steer-by-wire,Steering gearbox: housing,,1,0.288,Typical inside of a bought unit,SBW_Planetary_Housing,1186,66,675
+3 Steer-by-wire,Steering clutch: rotor,,1,0.257,Typical inside of a bought unit,SBW_Clutch_Rotor,1159,0,743
+3 Steer-by-wire,"Steering drive: pulley, 60 teeth",,1,0.251,Designed here,SBW_Pulley_60T,1180,0,731
+3 Steer-by-wire,"Steering pinion, 20 teeth",,1,0.238,Designed here,Pinion_20T,1556,0,412
+3 Steer-by-wire,Steering servo: windings,,1,0.197,Typical inside of a bought unit,SBW_Servo_Windings,1254,66,636
+3 Steer-by-wire,Steering clutch: coil,,1,0.166,Typical inside of a bought unit,SBW_Clutch_Coil,1154,0,746
+3 Steer-by-wire,Steering servo: rotor,,1,0.16,Typical inside of a bought unit,SBW_Servo_Rotor,1254,66,636
+3 Steer-by-wire,Steering servo: rear cover,,1,0.137,Typical inside of a bought unit,SBW_Servo_RearCover,1311,66,604
+3 Steer-by-wire,Steering servo: shaft,,1,0.12,Typical inside of a bought unit,SBW_Servo_Shaft,1256,66,635
+3 Steer-by-wire,Steering gearbox: carrier output shaft,,1,0.111,Typical inside of a bought unit,SBW_Planetary_Carrier_OutputShaft,1180,66,678
+3 Steer-by-wire,Steering servo: magnets,,1,0.086,Typical inside of a bought unit,SBW_Servo_Magnets,1254,66,636
+3 Steer-by-wire,"Steering drive: pulley, 20 teeth",,1,0.079,Designed here,SBW_Pulley_20T,1157,66,691
+3 Steer-by-wire,Steering clutch: armature plate,,1,0.074,Typical inside of a bought unit,SBW_Clutch_ArmaturePlate,1170,0,737
+3 Steer-by-wire,"Steering gearbox: ring gear, 108 teeth",,1,0.067,Typical inside of a bought unit,SBW_Planetary_RingGear_108T,1197,66,668
+3 Steer-by-wire,Steering drive: pulley bearings,,1,0.038,Shape of a bought part,SBW_PulleyBearings,1180,0,731
+3 Steer-by-wire,Steering gearbox: bearings,,1,0.035,Typical inside of a bought unit,SBW_Planetary_Bearings,1175,66,681
+3 Steer-by-wire,Steering gearbox: planet 48 teeth 1,,1,0.032,Typical inside of a bought unit,SBW_Planetary_Planet_48T_1,1194,76,662
+3 Steer-by-wire,Steering gearbox: planet 48 teeth 2,,1,0.032,Typical inside of a bought unit,SBW_Planetary_Planet_48T_2,1195,56,664
+3 Steer-by-wire,Steering gearbox: planet 48 teeth 3,,1,0.032,Typical inside of a bought unit,SBW_Planetary_Planet_48T_3,1203,68,678
+3 Steer-by-wire,Steering clutch: bearing,,1,0.031,Typical inside of a bought unit,SBW_Clutch_Bearing,1138,0,755
+3 Steer-by-wire,Steering servo: bearings,,1,0.028,Typical inside of a bought unit,SBW_Servo_Bearings,1252,66,637
+3 Steer-by-wire,Steering drive: pulley sleeve,,1,0.016,Designed here,SBW_PulleySleeve,1181,0,731
+3 Steer-by-wire,"Steering drive: belt 375 mm, 5M",,1,0.015,Shape of a bought part,SBW_Belt_375_5M,1175,16,722
+3 Steer-by-wire,Column angle sensor: case,,1,0.015,Typical inside of a bought unit,SBW_AngleSensor_Case,1040,0,810
+3 Steer-by-wire,Column angle sensor: magnet ring,,1,0.012,Typical inside of a bought unit,SBW_AngleSensor_MagnetRing,1042,0,809
+3 Steer-by-wire,Steering servo: drive board,,1,0.01,Typical inside of a bought unit,SBW_Servo_DriveBoard,1307,66,606
+3 Steer-by-wire,"Steering gearbox: sun, 12 teeth",,1,0.004,Typical inside of a bought unit,SBW_Planetary_Sun_12T,1202,66,666
+3 Steer-by-wire,Steering servo: encoder disc,,1,0.003,Typical inside of a bought unit,SBW_Servo_EncoderDisc,1296,66,612
+3 Steer-by-wire,Steering clutch: key,,1,0.002,Typical inside of a bought unit,SBW_Clutch_Key,1150,10,740
+3 Steer-by-wire,Column angle sensor: board,,1,0.002,Typical inside of a bought unit,SBW_AngleSensor_Board,1039,0,811
+4 Brakes,Front disc 160x4,,2,0.97,Designed here,FrontDisc_160x4,1448,584,285
+4 Brakes,Front caliper,,2,0.9,Space block for a bought part,FrontCaliper,1374,584,285
+4 Brakes,Rear inboard disc 180x4,,1,0.71,Designed here,RearInboardDisc_180x4,0,168,355
+4 Brakes,Brake servo: stator iron,,1,0.564,Typical inside of a bought unit,BBW_Servo_StatorIron,1190,40,480
+4 Brakes,Rear caliper,,1,0.45,Space block for a bought part,RearCaliper,70,168,355
+4 Brakes,Brake servo: housing,,1,0.391,Typical inside of a bought unit,BBW_Servo_Housing,1184,40,480
+4 Brakes,Brake drive: screw housing,,1,0.305,Designed here,BBW_ScrewHousing,1218,-20,480
+4 Brakes,"Brake fluid reservoir, two chambers",,1,0.25,Space block for a bought part,Reservoir_Dual,1460,-55,582
+4 Brakes,Brake pedal,,1,0.246,Designed here,BrakePedal_Al,1396,-55,505
+4 Brakes,Brake drive: screw 16x10,,1,0.218,Shape of a bought part,BBW_Screw_16x10,1209,-20,480
+4 Brakes,Brake servo: windings,,1,0.197,Typical inside of a bought unit,BBW_Servo_Windings,1190,40,480
+4 Brakes,Brake drive: push tube,,1,0.179,Designed here,BBW_PushTube,1264,-20,480
+4 Brakes,Brake servo: rotor,,1,0.16,Typical inside of a bought unit,BBW_Servo_Rotor,1190,40,480
+4 Brakes,Brake drive: ball nut SFU1610,,1,0.155,Shape of a bought part,BBW_BallNut_SFU1610,1190,-20,480
+4 Brakes,Brake servo: shaft,,1,0.144,Typical inside of a bought unit,BBW_Servo_Shaft,1182,40,480
+4 Brakes,Brake servo: rear cover,,1,0.137,Typical inside of a bought unit,BBW_Servo_RearCover,1255,40,480
+4 Brakes,Master cylinder: body,,1,0.135,Typical inside of a bought unit,MC_Body,1472,-55,396
+4 Brakes,Brake drive: push link,,1,0.1,Designed here,BBW_PushLink,1352,-20,488
+4 Brakes,Brake drive: belt cover,,1,0.095,Designed here,BBW_BeltCover,1125,10,480
+4 Brakes,Brake servo: magnets,,1,0.086,Typical inside of a bought unit,BBW_Servo_Magnets,1190,40,480
+4 Brakes,Brake drive: lost motion link,,1,0.054,Designed here,BBW_LostMotionLink,1409,-31,500
+4 Brakes,Brake drive: pulley 24 teeth screw,,1,0.043,Designed here,BBW_Pulley_24T_Screw,1130,-20,480
+4 Brakes,Brake drive: pulley 24 teeth servo,,1,0.041,Designed here,BBW_Pulley_24T_Servo,1130,40,480
+4 Brakes,Brake drive: screw bearings 7001,,1,0.039,Shape of a bought part,BBW_ScrewBearings_7001,1151,-20,480
+4 Brakes,Brake servo: bearings,,1,0.028,Typical inside of a bought unit,BBW_Servo_Bearings,1188,40,480
+4 Brakes,Master cylinder: push rod,,1,0.017,Typical inside of a bought unit,MC_PushRod,1420,-55,395
+4 Brakes,"Brake drive: belt 240 mm, 5M",,1,0.01,Shape of a bought part,BBW_Belt_240_5M,1130,10,480
+4 Brakes,Brake servo: drive board,,1,0.01,Typical inside of a bought unit,BBW_Servo_DriveBoard,1251,40,480
+4 Brakes,Master cylinder: piston front,,1,0.009,Typical inside of a bought unit,MC_PistonFront,1437,-55,395
+4 Brakes,Master cylinder: piston rear,,1,0.009,Typical inside of a bought unit,MC_PistonRear,1472,-55,395
+4 Brakes,Master cylinder: Spring2,,1,0.007,Typical inside of a bought unit,MC_Spring2,1492,-55,395
+4 Brakes,Master cylinder: Spring1,,1,0.006,Typical inside of a bought unit,MC_Spring1,1454,-55,395
+4 Brakes,Brake drive: balls,,1,0.004,Shape of a bought part,BBW_Balls,1187,-20,480
+4 Brakes,Brake servo: encoder disc,,1,0.003,Typical inside of a bought unit,BBW_Servo_EncoderDisc,1239,40,480
+4 Brakes,Master cylinder: seals,,1,0.001,Typical inside of a bought unit,MC_Seals,1455,-55,395
+4 Brakes,Brake drive: rod seal,,1,0.0,Shape of a bought part,BBW_RodSeal,1295,-20,480
+5 Electric drive,"Battery, 16s LFP 51.2 V 60 Ah",,1,30.0,Space block for a bought part,Battery_16s_LFP_51V2_60Ah,228,0,434
+5 Electric drive,"Traction motor, 48 V PMSM",,1,13.5,Space block for a bought part,Motor_PMSM_48V,-60,-162,511
+5 Electric drive,Half shaft,,2,5.2,Shape of a bought part,HalfShaft,0,313,326
+5 Electric drive,Motor controller,,1,4.0,Space block for a bought part,MotorController,215,-35,600
+5 Electric drive,Gearbox housing,,1,2.572,Designed here,GearboxHousing,-48,-75,414
+5 Electric drive,"Gearbox: output, 64 teeth",,1,2.007,Designed here,Gear_Output_64T,0,-36,365
+5 Electric drive,Gearbox cover,,1,1.697,Designed here,GearboxCover,-33,2,392
+5 Electric drive,"Gearbox: middle, 64 teeth",,1,1.603,Designed here,Gear_Middle_64T,-94,-71,412
+5 Electric drive,DC converters,,1,1.6,Space block for a bought part,DCDC_Converters,210,135,590
+5 Electric drive,Contactor and fuse box,,1,1.5,Space block for a bought part,AIR_Fuse_Box,-158,85,592
+5 Electric drive,Gearbox output shaft,,1,1.248,Designed here,GearShaft_Output,0,-4,365
+5 Electric drive,Battery tray aluminium,,1,1.138,Designed here,BatteryTray_Al,228,0,318
+5 Electric drive,"Gearbox middle shaft, 20 teeth",,1,0.764,Designed here,GearShaft_Middle_20T,-94,-47,412
+5 Electric drive,Gearbox bearings,,1,0.428,Shape of a bought part,Gearbox_Bearings,-30,-31,380
+5 Electric drive,"Gearbox: input, 20 teeth",,1,0.288,Designed here,Gear_Input_20T,-60,-71,511
+5 Electric drive,Accelerator pedal,,1,0.246,Designed here,AccelPedal_Al,1396,-150,505
+5 Electric drive,Gearbox input shaft,,1,0.2,Designed here,GearShaft_Input,-60,-90,511
+6 Self-driving,Wiring loom (mass allowance),,1,6.0,Space block for a bought part,WiringHarness_Allowance,402,0,318
+6 Self-driving,Main computer in sealed box,,1,1.8,Space block for a bought part,SVC_Compute_IPX5_Box,255,-60,748
+6 Self-driving,Low-level controller in box,,1,0.8,Designed here,LLC_CAN_Box,245,105,738
+6 Self-driving,Lamp guard,,1,0.685,Designed here,ASAL_TSAL_Cage,232,0,1573
+6 Self-driving,Stereo camera front,,1,0.45,Space block for a bought part,StereoCamera_Front,852,0,1422
+6 Self-driving,Radar front,,1,0.35,Space block for a bought part,Radar_Front,1666,0,608
+6 Self-driving,Blue auto lamp,,1,0.35,Space block for a bought part,ASAL_Blue,232,70,1530
+6 Self-driving,Red traction-live lamp,,1,0.35,Space block for a bought part,TSAL_Red,232,-70,1530
+6 Self-driving,GNSS and inertial unit,,1,0.3,Space block for a bought part,GNSS_INS_Receiver,240,-20,670
+6 Self-driving,GNSS antenna,,1,0.2,Space block for a bought part,GNSS_Antenna,500,0,1510
+8 Cockpit and safety,Seat,,1,5.5,Space block for a bought part,Seat,552,-13,604
+8 Cockpit and safety,"Harness, 5 point",,1,2.2,Space block for a bought part,Harness_5pt,550,0,576
+8 Cockpit and safety,Fire extinguisher,,1,2.0,Space block for a bought part,FireExtinguisher,894,-248,498
+8 Cockpit and safety,Dashboard,,1,1.0,Designed here,Dashboard,1090,0,766
+8 Cockpit and safety,Reverse light and alarm,,1,0.25,Space block for a bought part,ReverseLight_Alarm,218,105,1348
+8 Cockpit and safety,Brake light,,1,0.2,Space block for a bought part,BrakeLight,218,0,1348
+8 Cockpit and safety,Kill switch cockpit,,1,0.15,Space block for a bought part,KillSwitch_Cockpit,800,345,690
+8 Cockpit and safety,Kill switch external,,1,0.15,Space block for a bought part,KillSwitch_External,192,-262,1330

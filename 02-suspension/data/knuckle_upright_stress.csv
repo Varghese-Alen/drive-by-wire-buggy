@@ -1,0 +1,7 @@
+part,load_case,peak_stress_MPa_away_from_bores,safety_factor_on_503MPa,max_displacement_mm
+Knuckle_7075,landing_5g,34,14.95,0.092
+Knuckle_7075,strike_3g,102,4.94,0.278
+Knuckle_7075,braking,16,31.4,0.035
+RearUpright_7075,landing_5g,17,29.43,0.036
+RearUpright_7075,strike_3g,10,51.57,0.014
+RearUpright_7075,drive_and_bump,7,73.52,0.014

@@ -1,0 +1,328 @@
+newmtl RRH_L
+Kd 0.75 0.12 0.10
+newmtl RRH_R
+Kd 0.75 0.12 0.10
+newmtl ALC
+Kd 0.75 0.12 0.10
+newmtl BLC
+Kd 0.75 0.12 0.10
+newmtl RHO_L
+Kd 0.75 0.12 0.10
+newmtl RHO_R
+Kd 0.75 0.12 0.10
+newmtl RHOD
+Kd 0.85 0.55 0.10
+newmtl CLC
+Kd 0.75 0.12 0.10
+newmtl FBMUP_L
+Kd 0.75 0.12 0.10
+newmtl FBMUP_R
+Kd 0.75 0.12 0.10
+newmtl FBMLOW_L
+Kd 0.75 0.12 0.10
+newmtl FBMLOW_R
+Kd 0.75 0.12 0.10
+newmtl LFS_L
+Kd 0.75 0.12 0.10
+newmtl LFS_R
+Kd 0.75 0.12 0.10
+newmtl FLC
+Kd 0.75 0.12 0.10
+newmtl ELC
+Kd 0.75 0.12 0.10
+newmtl GLC
+Kd 0.75 0.12 0.10
+newmtl SIM_L
+Kd 0.85 0.55 0.10
+newmtl SIM_R
+Kd 0.85 0.55 0.10
+newmtl NOSE_L
+Kd 0.85 0.55 0.10
+newmtl NOSE_R
+Kd 0.85 0.55 0.10
+newmtl FABUP_L
+Kd 0.85 0.55 0.10
+newmtl FABUP_R
+Kd 0.85 0.55 0.10
+newmtl FABMID_L
+Kd 0.85 0.55 0.10
+newmtl FABMID_R
+Kd 0.85 0.55 0.10
+newmtl FABV_L
+Kd 0.85 0.55 0.10
+newmtl FABV_R
+Kd 0.85 0.55 0.10
+newmtl FABLOW_L
+Kd 0.85 0.55 0.10
+newmtl FABLOW_R
+Kd 0.85 0.55 0.10
+newmtl RLC
+Kd 0.85 0.55 0.10
+newmtl TLC
+Kd 0.55 0.57 0.60
+newmtl FMID_L
+Kd 0.55 0.57 0.60
+newmtl FMID_R
+Kd 0.55 0.57 0.60
+newmtl FTOWX
+Kd 0.55 0.57 0.60
+newmtl SIDEV1_L
+Kd 0.55 0.57 0.60
+newmtl SIDEV1_R
+Kd 0.55 0.57 0.60
+newmtl SIDEV2_L
+Kd 0.55 0.57 0.60
+newmtl SIDEV2_R
+Kd 0.55 0.57 0.60
+newmtl RDIAG1_L
+Kd 0.55 0.57 0.60
+newmtl RDIAG1_R
+Kd 0.55 0.57 0.60
+newmtl RMID_L
+Kd 0.55 0.57 0.60
+newmtl RMID_R
+Kd 0.55 0.57 0.60
+newmtl GBX1
+Kd 0.55 0.57 0.60
+newmtl GBX2
+Kd 0.55 0.57 0.60
+newmtl RXD
+Kd 0.55 0.57 0.60
+newmtl LDB
+Kd 0.85 0.55 0.10
+newmtl BELT
+Kd 0.55 0.57 0.60
+newmtl UST1
+Kd 0.55 0.57 0.60
+newmtl UST2
+Kd 0.55 0.57 0.60
+newmtl SHKV1_L
+Kd 0.55 0.57 0.60
+newmtl SHKV1_R
+Kd 0.55 0.57 0.60
+newmtl SHKV2_L
+Kd 0.55 0.57 0.60
+newmtl SHKV2_R
+Kd 0.55 0.57 0.60
+newmtl SHKX
+Kd 0.55 0.57 0.60
+newmtl FMV_L
+Kd 0.55 0.57 0.60
+newmtl FMV_R
+Kd 0.55 0.57 0.60
+newmtl RSV1_L
+Kd 0.55 0.57 0.60
+newmtl RSV1_R
+Kd 0.55 0.57 0.60
+newmtl RSV2_L
+Kd 0.55 0.57 0.60
+newmtl RSV2_R
+Kd 0.55 0.57 0.60
+newmtl RSX
+Kd 0.55 0.57 0.60
+newmtl DASHX
+Kd 0.75 0.12 0.10
+newmtl RACKX
+Kd 0.55 0.57 0.60
+newmtl Firewall_Al_2mm
+Kd 0.80 0.82 0.85
+newmtl SkidPlate_Al_3mm
+Kd 0.70 0.72 0.75
+newmtl RoofPanel_PP_5mm
+Kd 0.12 0.13 0.15
+newmtl SidePanel_PP_2mm_L
+Kd 0.10 0.25 0.55
+newmtl SidePanel_PP_2mm_R
+Kd 0.10 0.25 0.55
+newmtl LowerArm_L
+Kd 0.15 0.20 0.60
+newmtl LowerArm_R
+Kd 0.15 0.20 0.60
+newmtl UpperArm_L
+Kd 0.15 0.20 0.60
+newmtl UpperArm_R
+Kd 0.15 0.20 0.60
+newmtl Knuckle_7075_L
+Kd 0.62 0.64 0.68
+newmtl Knuckle_7075_R
+Kd 0.62 0.64 0.68
+newmtl FrontDisc_160x4_L
+Kd 0.45 0.45 0.47
+newmtl FrontDisc_160x4_R
+Kd 0.45 0.45 0.47
+newmtl FrontCaliper_L
+Kd 0.75 0.10 0.10
+newmtl FrontCaliper_R
+Kd 0.75 0.10 0.10
+newmtl AirShock_F_L
+Kd 0.85 0.55 0.05
+newmtl AirShock_F_R
+Kd 0.85 0.55 0.05
+newmtl AirShock_R_L
+Kd 0.85 0.55 0.05
+newmtl AirShock_R_R
+Kd 0.85 0.55 0.05
+newmtl Bracket_LF_L
+Kd 0.35 0.35 0.38
+newmtl Bracket_LF_R
+Kd 0.35 0.35 0.38
+newmtl Bracket_LR_L
+Kd 0.35 0.35 0.38
+newmtl Bracket_LR_R
+Kd 0.35 0.35 0.38
+newmtl Bracket_UF_L
+Kd 0.35 0.35 0.38
+newmtl Bracket_UF_R
+Kd 0.35 0.35 0.38
+newmtl Bracket_UR_L
+Kd 0.35 0.35 0.38
+newmtl Bracket_UR_R
+Kd 0.35 0.35 0.38
+newmtl Bracket_SU_L
+Kd 0.35 0.35 0.38
+newmtl Bracket_SU_R
+Kd 0.35 0.35 0.38
+newmtl H_Arm_L
+Kd 0.15 0.20 0.60
+newmtl H_Arm_R
+Kd 0.15 0.20 0.60
+newmtl UpperLink_L
+Kd 0.15 0.20 0.60
+newmtl UpperLink_R
+Kd 0.15 0.20 0.60
+newmtl RearUpright_7075_L
+Kd 0.62 0.64 0.68
+newmtl RearUpright_7075_R
+Kd 0.62 0.64 0.68
+newmtl Bracket_LIF_L
+Kd 0.35 0.35 0.38
+newmtl Bracket_LIF_R
+Kd 0.35 0.35 0.38
+newmtl Bracket_LIR_L
+Kd 0.35 0.35 0.38
+newmtl Bracket_LIR_R
+Kd 0.35 0.35 0.38
+newmtl Bracket_SU_L001
+Kd 0.60 0.60 0.60
+newmtl Bracket_SU_R001
+Kd 0.60 0.60 0.60
+newmtl Bracket_UI_L
+Kd 0.35 0.35 0.38
+newmtl Bracket_UI_R
+Kd 0.35 0.35 0.38
+newmtl GearboxHousing
+Kd 0.55 0.58 0.62
+newmtl GearboxCover
+Kd 0.55 0.58 0.62
+newmtl Motor_PMSM_48V
+Kd 0.20 0.45 0.25
+newmtl HalfShaft_L
+Kd 0.70 0.10 0.35
+newmtl HalfShaft_R
+Kd 0.70 0.10 0.35
+newmtl Battery_16s_LFP_51V2_60Ah
+Kd 0.95 0.75 0.10
+newmtl BatteryTray_Al
+Kd 0.60 0.62 0.65
+newmtl MotorController
+Kd 0.25 0.27 0.30
+newmtl DCDC_Converters
+Kd 0.30 0.32 0.36
+newmtl AIR_Fuse_Box
+Kd 0.85 0.45 0.05
+newmtl RearInboardDisc_180x4
+Kd 0.45 0.45 0.47
+newmtl RearCaliper
+Kd 0.75 0.10 0.10
+newmtl RackHousing
+Kd 0.80 0.45 0.10
+newmtl TieRod_L
+Kd 0.80 0.45 0.10
+newmtl TieRod_R
+Kd 0.80 0.45 0.10
+newmtl LowerColumn
+Kd 0.50 0.50 0.52
+newmtl UpperColumn
+Kd 0.50 0.50 0.52
+newmtl SteeringWheel
+Kd 0.10 0.10 0.10
+newmtl SBW_Belt_375_5M
+Kd 0.10 0.10 0.11
+newmtl SBW_Clutch_Magnet
+Kd 0.55 0.10 0.10
+newmtl SBW_Planetary_Housing
+Kd 0.55 0.58 0.62
+newmtl SBW_Servo_Housing
+Kd 0.20 0.45 0.25
+newmtl SBW_Servo_RearCover
+Kd 0.16 0.17 0.19
+newmtl SBW_AngleSensor_Case
+Kd 0.10 0.35 0.75
+newmtl SBW_AngleSensor_MagnetRing
+Kd 0.55 0.10 0.12
+newmtl Rack
+Kd 0.60 0.60 0.62
+newmtl Pinion_20T
+Kd 0.80 0.55 0.12
+newmtl BrakePedal_Al
+Kd 0.70 0.70 0.72
+newmtl AccelPedal_Al
+Kd 0.70 0.70 0.72
+newmtl Reservoir_Dual
+Kd 0.90 0.90 0.80
+newmtl BBW_LostMotionLink
+Kd 0.55 0.10 0.10
+newmtl BBW_Belt_240_5M
+Kd 0.10 0.10 0.11
+newmtl BBW_BeltCover
+Kd 0.30 0.31 0.33
+newmtl BBW_ScrewHousing
+Kd 0.62 0.64 0.68
+newmtl BBW_PushTube
+Kd 0.55 0.57 0.62
+newmtl BBW_Servo_Housing
+Kd 0.20 0.45 0.25
+newmtl BBW_Servo_RearCover
+Kd 0.16 0.17 0.19
+newmtl MC_Body
+Kd 0.65 0.65 0.68
+newmtl BBW_PushLink
+Kd 0.50 0.50 0.52
+newmtl Seat
+Kd 0.90 0.70 0.10
+newmtl Harness_5pt
+Kd 0.70 0.10 0.10
+newmtl FireExtinguisher
+Kd 0.85 0.05 0.05
+newmtl Dashboard
+Kd 0.15 0.15 0.17
+newmtl KillSwitch_Cockpit
+Kd 0.95 0.05 0.05
+newmtl KillSwitch_External
+Kd 0.95 0.05 0.05
+newmtl SVC_Compute_IPX5_Box
+Kd 0.05 0.35 0.30
+newmtl LLC_CAN_Box
+Kd 0.05 0.35 0.30
+newmtl StereoCamera_Front
+Kd 0.10 0.30 0.80
+newmtl Radar_Front
+Kd 0.10 0.30 0.80
+newmtl GNSS_Antenna
+Kd 0.95 0.95 0.95
+newmtl GNSS_INS_Receiver
+Kd 0.10 0.30 0.80
+newmtl ASAL_Blue
+Kd 0.05 0.20 0.95
+newmtl TSAL_Red
+Kd 0.95 0.10 0.05
+newmtl ASAL_TSAL_Cage
+Kd 0.50 0.50 0.52
+newmtl BrakeLight
+Kd 0.95 0.05 0.05
+newmtl ReverseLight_Alarm
+Kd 0.95 0.95 0.95
+newmtl FrontTowBar
+Kd 0.55 0.57 0.60
+newmtl RearTowTab_8mm
+Kd 0.55 0.57 0.60

@@ -1,0 +1,46 @@
+axle,load_case,member,peak_stress_MPa,safety_factor_on_435MPa,min_axial_N
+front,bump_3g,Lower arm,16,27.54,0
+front,bump_3g,Lower arm cross,4,116.95,-26
+front,bump_3g,Upper arm,127,3.43,-1231
+front,bump_3g,Upper arm cross,28,15.52,-18
+front,bump_3g,Tie rod,4,108.0,-421
+front,landing_5g,Lower arm,26,16.53,0
+front,landing_5g,Lower arm cross,6,70.17,-43
+front,landing_5g,Upper arm,211,2.06,-2052
+front,landing_5g,Upper arm cross,47,9.31,-30
+front,landing_5g,Tie rod,7,64.8,-701
+front,cornering,Lower arm,11,39.07,-811
+front,cornering,Lower arm cross,3,171.03,0
+front,cornering,Upper arm,49,8.91,-139
+front,cornering,Upper arm cross,11,38.66,-30
+front,cornering,Tie rod,2,184.78,0
+front,strike_3g,Lower arm,10,41.49,-882
+front,strike_3g,Lower arm cross,3,127.25,0
+front,strike_3g,Upper arm,106,4.09,-2948
+front,strike_3g,Upper arm cross,17,25.18,0
+front,strike_3g,Tie rod,20,21.71,0
+front,braking,Lower arm,28,15.54,-1801
+front,braking,Lower arm cross,9,51.1,-6
+front,braking,Upper arm,65,6.67,-1319
+front,braking,Upper arm cross,15,28.32,0
+front,braking,Tie rod,2,181.26,0
+rear,bump_3g,H-arm,205,2.12,-50
+rear,bump_3g,H-arm outer sleeve,16,27.07,0
+rear,bump_3g,H-arm brace,178,2.44,-999
+rear,bump_3g,Upper link,13,32.94,-1350
+rear,landing_5g,H-arm,342,1.27,-84
+rear,landing_5g,H-arm outer sleeve,27,16.24,0
+rear,landing_5g,H-arm brace,297,1.46,-1665
+rear,landing_5g,Upper link,22,19.76,-2250
+rear,cornering,H-arm,74,5.85,-1574
+rear,cornering,H-arm outer sleeve,17,25.29,-443
+rear,cornering,H-arm brace,68,6.42,-432
+rear,cornering,Upper link,8,52.07,0
+rear,strike_3g,H-arm,196,2.22,-2306
+rear,strike_3g,H-arm outer sleeve,50,8.62,-1407
+rear,strike_3g,H-arm brace,280,1.55,-575
+rear,strike_3g,Upper link,9,47.95,-900
+rear,drive_and_bump,H-arm,160,2.72,-548
+rear,drive_and_bump,H-arm outer sleeve,21,20.32,-343
+rear,drive_and_bump,H-arm brace,200,2.18,-1022
+rear,drive_and_bump,Upper link,9,48.24,-900

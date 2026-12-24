@@ -1,0 +1,10 @@
+{
+  "limit_g": 0.65918956566017162,
+  "understeer_deg_per_g": 0.064500598626094738,
+  "inner_wheel_lift_g": null,
+  "lane_change_kmh": 26,
+  "slalom_kmh": 21,
+  "grip": 0.7,
+  "front_roll_share": 0.33057512149618778,
+  "roll_at_limit_deg": 3.34076284081238
+}

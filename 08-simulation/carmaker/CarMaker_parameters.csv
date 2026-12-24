@@ -1,0 +1,54 @@
+CarMaker_section,parameter,value,unit,source_or_status
+Bodies,"Body (sprung, no driver) mass",175.24,kg,CAD
+Bodies,"Body (sprung, no driver) position in Fr1 (x y z)",0.793 -0.015 0.541,m,CAD
+Bodies,"Body (sprung, no driver) inertia (Ixx Iyy Izz)",21.689 63.970 57.373,kg m2,CAD; products of inertia not computed
+Bodies,Wheel carrier FL mass,1.64,kg,CAD
+Bodies,Wheel carrier FL position in Fr1 (x y z),1.743 0.561 0.288,m,CAD
+Bodies,Wheel carrier FL inertia (Ixx Iyy Izz),0.003 0.004 0.004,kg m2,CAD; products of inertia not computed
+Bodies,Wheel FL mass,8.23,kg,CAD
+Bodies,Wheel FL position in Fr1 (x y z),1.760 0.638 0.285,m,CAD
+Bodies,Wheel FL inertia (Ixx Iyy Izz),0.196 0.341 0.196,kg m2,CAD; products of inertia not computed
+Bodies,Wheel carrier RL mass,1.19,kg,CAD
+Bodies,Wheel carrier RL position in Fr1 (x y z),0.310 0.549 0.279,m,CAD
+Bodies,Wheel carrier RL inertia (Ixx Iyy Izz),0.005 0.005 0.001,kg m2,CAD; products of inertia not computed
+Bodies,Wheel RL mass,8.36,kg,CAD
+Bodies,Wheel RL position in Fr1 (x y z),0.312 0.614 0.285,m,CAD
+Bodies,Wheel RL inertia (Ixx Iyy Izz),0.194 0.340 0.195,kg m2,CAD; products of inertia not computed
+Bodies,Driver (trim load) mass / position,75 / 0.972 0.000 0.640,kg / m,ASSUMED seated CG
+Vehicle,Wheelbase,1.4478,m,design
+Vehicle,Track front / rear,1.2700 / 1.2192,m,design
+Vehicle,Fr1 origin,"0.312 m behind the rear axle, on the ground",,CAD
+Suspension,Spring rate at shock front,10136,N/m,sized for 1.5 Hz
+Suspension,Motion ratio (shock/wheel) front,0.636,-,kinematics
+Suspension,Damping at shock front,753,N s/m,sized for 0.35 critical; TEST the real shock
+Suspension,Shock length at design height front,368.0,mm,kinematics
+Suspension,Spring rate at shock rear,22653,N/m,sized for 1.7 Hz
+Suspension,Motion ratio (shock/wheel) rear,0.631,-,kinematics
+Suspension,Damping at shock rear,1485,N s/m,sized for 0.35 critical; TEST the real shock
+Suspension,Shock length at design height rear,370.3,mm,kinematics
+Suspension,Bump / rebound travel,100 / 75,mm,design
+Suspension,Kinematics table front,kin_front.csv,,MATLAB
+Suspension,Kinematics table rear,kin_rear.csv,,MATLAB
+Suspension,Stabiliser bars,none,,design
+Steering,Type,rack and pinion,,design
+Steering,Rack travel each way,54.0,mm,design
+Steering,Pinion pitch radius,20.0,mm,"design, module 2, 20 teeth"
+Steering,Rack travel per wheel angle,0.02000,m/rad,design
+Steering,Column angle per road wheel angle,4.06,-,kinematics
+Steering,Steer kinematics table,kin_steer.csv,,MATLAB
+Brake,"Pressure to brake torque front / rear, per wheel",4.0 / 2.3,Nm/bar,assumed for motorcycle calipers
+Brake,Tandem master cylinder bore,20.6,mm,design
+Brake,Pedal ratio,4.82,-,CAD
+Brake,Brake-by-wire first-order lag used here,0.06,s,ASSUMED; measure on rig
+Tires,Size,23x7-10; unloaded radius 0.292; loaded 0.285,m,design
+Tires,Tyre model data,MISSING,,"No measured data. Use the CarMaker tyre generator, then correct from test"
+Powertrain,Layout,"single motor, rear axle, fixed ratio, no differential",,design
+Powertrain,Overall ratio,10.24,-,"design, 20:64 twice"
+Powertrain,Motor peak torque / power,45 / 7.5,Nm / kW,TARGET for purchase
+Powertrain,Battery,"51.2 V, 60 Ah, power held to 8.5 kW",,"TARGET; rule limit 9 kW, 60 V"
+Powertrain,Driveline efficiency,0.92,-,ASSUMED
+Powertrain,Autonomous speed limit,30 km/h; reverse 10 km/h,,Rule D.3.2
+Sensors,Stereo camera position in Fr1,1.178 0.000 1.422,m,CAD
+Sensors,Radar position in Fr1,1.992 0.000 0.607,m,CAD
+Sensors,GNSS antenna position in Fr1,0.812 0.000 1.518,m,CAD
+Sensors,Front hitch position in Fr1,2.018 0.000 0.506,m,CAD

@@ -1,0 +1,4 @@
+protection,column_deg,road_wheel_deg
+"no torque limit, trip at 10 deg",44.5625159024537,10.0664342566573
+"0.8 Nm limit, trip at 5 deg",25.8740404374695,5.82137350439413
+"0.8 Nm and 900 rpm limit, trip at 3 deg, 15 ms clutch",7.62738438524957,1.71298090371927

@@ -1,0 +1,20 @@
+{
+  "roll_axis_height_at_cg_mm": 201.43233799590234,
+  "roll_stiffness_Nm_per_deg": [
+    57.707915037266282,
+    116.86031857958733
+  ],
+  "roll_gradient_deg_per_g": 5.0687182424107284,
+  "front_roll_stiffness_share_pct": 33.05751214961878,
+  "pitch_deg_at_0p6g_braking": 4.39531633496904,
+  "anti_dive_pct": 0,
+  "anti_squat_pct": 0,
+  "compliance_steer_deg_per_kN": [
+    -0.08023,
+    -0.07191
+  ],
+  "compliance_camber_deg_per_kN": [
+    0.12636,
+    0.13036
+  ]
+}

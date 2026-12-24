@@ -1,0 +1,6 @@
+scene,runs,passed,smallest_gap_m,largest_gap_m,worst_impact_kmh
+Parked car,12,12,5.77715133252291,6.37108723989699,0
+Person crossing,12,12,5.78004605761141,6.33819806965706,0
+Person beside the lane,12,12,NaN,NaN,0
+Slower car ahead,12,12,5.75141867206969,8.38431666666664,0
+Person steps out late,12,0,0,0,18.5678079180984

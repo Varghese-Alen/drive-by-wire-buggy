@@ -1,0 +1,7 @@
+__pycache__/
+*.FCStd
+*.FCBak
+*.prt.*
+*.asm.*
+*.log
+*.kicad_prl

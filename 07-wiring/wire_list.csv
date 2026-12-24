@@ -1,0 +1,147 @@
+net,device,device_name,pin,pin_name
+HV_BATT+,BT1,Battery 16s LFP 51.2 V 60 Ah,+,PACK+
+HV_BATT+,F1,Main fuse 175 A,1,IN
+HV-,BT1,Battery 16s LFP 51.2 V 60 Ah,-,PACK-
+HV-,U1,Motor controller 48 V,B-,B-
+HV-,PS1,"DC-DC 48 V regulated 600 W, isolated",I-,IN-
+HV-,PS2,"DC-DC 24 V 240 W, isolated",I-,IN-
+HV-,H2,"Red lamp, traction live",2,-
+CAN_H,BT1,Battery 16s LFP 51.2 V 60 Ah,CH,BMS CAN H
+CAN_H,U1,Motor controller 48 V,CH,CAN H
+CAN_H,A1,Low-level controller: Teensy 4.1 on carrier board,C1H,CAN1 H
+CAN_H,A2,"Main computer, Jetson class",CH,CAN H
+CAN_H,A4,Radar,CH,CAN H
+CAN_H,R1,CAN end resistor 120 ohm,1,H
+CAN_H,R2,CAN end resistor 120 ohm,1,H
+CAN_L,BT1,Battery 16s LFP 51.2 V 60 Ah,CL,BMS CAN L
+CAN_L,U1,Motor controller 48 V,CL,CAN L
+CAN_L,A1,Low-level controller: Teensy 4.1 on carrier board,C1L,CAN1 L
+CAN_L,A2,"Main computer, Jetson class",CL,CAN L
+CAN_L,A4,Radar,CL,CAN L
+CAN_L,R1,CAN end resistor 120 ohm,2,L
+CAN_L,R2,CAN end resistor 120 ohm,2,L
+SHUTDOWN_3,BT1,Battery 16s LFP 51.2 V 60 Ah,I1,INTERLOCK IN
+SHUTDOWN_3,K2,"Safety relay, watchdog driven",2,OUT
+SHUTDOWN_4,BT1,Battery 16s LFP 51.2 V 60 Ah,I2,INTERLOCK OUT
+SHUTDOWN_4,K1,Main contactor + precharge,A1,COIL +
+HV_FUSED,F1,Main fuse 175 A,2,OUT
+HV_FUSED,K1,Main contactor + precharge,1,MAIN IN
+HV_FUSED,S5,Service switch + fuse 10 A (before contactor),1,IN
+HV+,K1,Main contactor + precharge,2,MAIN OUT
+HV+,U1,Motor controller 48 V,B+,B+
+HV+,PS1,"DC-DC 48 V regulated 600 W, isolated",I+,IN+
+HV+,H2,"Red lamp, traction live",1,+
+GND,K1,Main contactor + precharge,A2,COIL -
+GND,PS1,"DC-DC 48 V regulated 600 W, isolated",O-,OUT-
+GND,PS2,"DC-DC 24 V 240 W, isolated",O-,OUT-
+GND,PS3,DC-DC 24 V to 5 V 10 A,I-,IN-
+GND,PS3,DC-DC 24 V to 5 V 10 A,O-,OUT-
+GND,K2,"Safety relay, watchdog driven",A2,COIL -
+GND,A1,Low-level controller: Teensy 4.1 on carrier board,G,GND
+GND,M2,Steering servo 400 W,V-,DC-
+GND,M3,Brake servo 400 W,V-,DC-
+GND,Q1,Clutch driver MOSFET,G,GND
+GND,Y1,Steering clutch 24 V,2,COIL -
+GND,B1,"Column angle sensor, dual output",G,GND
+GND,B2,"Accelerator pedal, dual output",G,GND
+GND,B3,"Brake pressure, front circuit",G,GND
+GND,B4,"Brake pressure, rear circuit",G,GND
+GND,B5,Brake rod position,G,GND
+GND,B6,"Wheel speed, hall",G,GND
+GND,A2,"Main computer, Jetson class",G,GND
+GND,A4,Radar,G,GND
+GND,A5,GNSS and inertial unit,G,GND
+GND,H1,"Blue lamp, auto mode",2,-
+GND,H3,Brake light 5 V,2,-
+CONTACTOR_FB,K1,Main contactor + precharge,AX,AUX CONTACT
+CONTACTOR_FB,A1,Low-level controller: Teensy 4.1 on carrier board,25,CONTACTOR AUX
+PH_U,U1,Motor controller 48 V,U,PHASE U
+PH_U,M1,Traction motor PMSM,U,U
+PH_V,U1,Motor controller 48 V,V,PHASE V
+PH_V,M1,Traction motor PMSM,V,V
+PH_W,U1,Motor controller 48 V,W,PHASE W
+PH_W,M1,Traction motor PMSM,W,W
+THROTTLE_OUT,U1,Motor controller 48 V,TH,THROTTLE 0-5 V
+THROTTLE_OUT,A1,Low-level controller: Teensy 4.1 on carrier board,24,THROTTLE OUT
+TRACTION_EN,U1,Motor controller 48 V,EN,ENABLE
+TRACTION_EN,A1,Low-level controller: Teensy 4.1 on carrier board,9,TRACTION ENABLE
+BRAKE_SW,U1,Motor controller 48 V,BR,BRAKE CUTOFF
+BRAKE_SW,A1,Low-level controller: Teensy 4.1 on carrier board,22,BRAKE SWITCH
+BRAKE_SW,S4,Brake pedal switch,2,NO
+BRAKE_SW,H3,Brake light 5 V,1,+
+ACT_48V,PS1,"DC-DC 48 V regulated 600 W, isolated",O+,OUT+
+ACT_48V,F2,"Fuse 15 A, steering",1,IN
+ACT_48V,F3,"Fuse 20 A, brake",1,IN
+HV_AUX,S5,Service switch + fuse 10 A (before contactor),2,OUT
+HV_AUX,PS2,"DC-DC 24 V 240 W, isolated",I+,IN+
+P24,PS2,"DC-DC 24 V 240 W, isolated",O+,OUT+
+P24,PS3,DC-DC 24 V to 5 V 10 A,I+,IN+
+P24,S1,"Kill switch, cockpit",1,IN
+P24,A2,"Main computer, Jetson class",V,24 V IN
+P24,A4,Radar,V,24 V
+P5,PS3,DC-DC 24 V to 5 V 10 A,O+,OUT+
+P5,S3,Manual / auto key switch,1,COM
+P5,A1,Low-level controller: Teensy 4.1 on carrier board,5V,VIN 5 V
+P5,B1,"Column angle sensor, dual output",5V,5 V
+P5,B2,"Accelerator pedal, dual output",5V,5 V
+P5,B3,"Brake pressure, front circuit",5V,5 V
+P5,B4,"Brake pressure, rear circuit",5V,5 V
+P5,B5,Brake rod position,5V,5 V
+P5,B6,"Wheel speed, hall",5V,5 V
+P5,S4,Brake pedal switch,1,COM
+P5,A5,GNSS and inertial unit,V,5 V
+SHUTDOWN_1,S1,"Kill switch, cockpit",2,OUT
+SHUTDOWN_1,S2,"Kill switch, external",1,IN
+SHUTDOWN_2,S2,"Kill switch, external",2,OUT
+SHUTDOWN_2,K2,"Safety relay, watchdog driven",1,IN
+SHUTDOWN_2,Q1,Clutch driver MOSFET,V,SUPPLY
+WATCHDOG_OK,K2,"Safety relay, watchdog driven",A1,COIL
+WATCHDOG_OK,A1,Low-level controller: Teensy 4.1 on carrier board,8,WATCHDOG
+MODE_AUTO,S3,Manual / auto key switch,2,AUTO
+MODE_AUTO,A1,Low-level controller: Teensy 4.1 on carrier board,21,MODE SWITCH
+STEER_48V,F2,"Fuse 15 A, steering",2,OUT
+STEER_48V,M2,Steering servo 400 W,V+,DC+
+BRAKE_48V,F3,"Fuse 20 A, brake",2,OUT
+BRAKE_48V,M3,Brake servo 400 W,V+,DC+
+STEER_STEP,A1,Low-level controller: Teensy 4.1 on carrier board,1,STEER PULSE
+STEER_STEP,M2,Steering servo 400 W,PU,PULSE
+STEER_DIR,A1,Low-level controller: Teensy 4.1 on carrier board,2,STEER DIR
+STEER_DIR,M2,Steering servo 400 W,DI,DIR
+STEER_EN,A1,Low-level controller: Teensy 4.1 on carrier board,3,STEER ENABLE
+STEER_EN,M2,Steering servo 400 W,EN,ENABLE
+BRAKE_STEP,A1,Low-level controller: Teensy 4.1 on carrier board,4,BRAKE PULSE
+BRAKE_STEP,M3,Brake servo 400 W,PU,PULSE
+BRAKE_DIR,A1,Low-level controller: Teensy 4.1 on carrier board,5,BRAKE DIR
+BRAKE_DIR,M3,Brake servo 400 W,DI,DIR
+BRAKE_EN,A1,Low-level controller: Teensy 4.1 on carrier board,6,BRAKE ENABLE
+BRAKE_EN,M3,Brake servo 400 W,EN,ENABLE
+CLUTCH_GATE,A1,Low-level controller: Teensy 4.1 on carrier board,7,CLUTCH DRIVE
+CLUTCH_GATE,Q1,Clutch driver MOSFET,IN,GATE
+ANGLE_A,A1,Low-level controller: Teensy 4.1 on carrier board,14,ANGLE SENSOR A
+ANGLE_A,B1,"Column angle sensor, dual output",A,OUT A
+ANGLE_B,A1,Low-level controller: Teensy 4.1 on carrier board,15,ANGLE SENSOR B
+ANGLE_B,B1,"Column angle sensor, dual output",B,OUT B
+APPS_A,A1,Low-level controller: Teensy 4.1 on carrier board,16,PEDAL A
+APPS_A,B2,"Accelerator pedal, dual output",A,OUT A
+APPS_B,A1,Low-level controller: Teensy 4.1 on carrier board,17,PEDAL B
+APPS_B,B2,"Accelerator pedal, dual output",B,OUT B
+P_FRONT,A1,Low-level controller: Teensy 4.1 on carrier board,18,PRESSURE FRONT
+P_FRONT,B3,"Brake pressure, front circuit",S,SIGNAL
+P_REAR,A1,Low-level controller: Teensy 4.1 on carrier board,19,PRESSURE REAR
+P_REAR,B4,"Brake pressure, rear circuit",S,SIGNAL
+ROD_POS,A1,Low-level controller: Teensy 4.1 on carrier board,20,ROD POSITION
+ROD_POS,B5,Brake rod position,S,SIGNAL
+WHEEL_SPEED,A1,Low-level controller: Teensy 4.1 on carrier board,23,WHEEL SPEED
+WHEEL_SPEED,B6,"Wheel speed, hall",S,SIGNAL
+STEER_ALM,A1,Low-level controller: Teensy 4.1 on carrier board,26,STEER ALARM
+STEER_ALM,M2,Steering servo 400 W,AL,ALARM
+BRAKE_ALM,A1,Low-level controller: Teensy 4.1 on carrier board,27,BRAKE ALARM
+BRAKE_ALM,M3,Brake servo 400 W,AL,ALARM
+LAMP_AUTO,A1,Low-level controller: Teensy 4.1 on carrier board,28,LAMP BLUE
+LAMP_AUTO,H1,"Blue lamp, auto mode",1,+
+CLUTCH+,Q1,Clutch driver MOSFET,O,OUT
+CLUTCH+,Y1,Steering clutch 24 V,1,COIL +
+CAM_USB,A2,"Main computer, Jetson class",U1,CAMERA USB
+CAM_USB,A3,Stereo camera,U,USB
+GNSS_TX,A2,"Main computer, Jetson class",U2,GNSS SERIAL
+GNSS_TX,A5,GNSS and inertial unit,TX,SERIAL OUT
