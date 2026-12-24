@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Drive-by-wire off-road buggy: workshop manual</title>
+<title>aBAJA, the autonomous (driverless) buggy: workshop manual</title>
 <meta name="description" content="Open design files, build steps, simulation results and parts for a single-seat electric buggy with steer-by-wire and brake-by-wire.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Lato:wght@400;700&family=Nanum+Myeongjo:wght@400;700&display=swap">
@@ -99,11 +99,11 @@ figcaption{color:var(--ink2);font-size:15px;margin-top:8px}
 </head>
 <body>
 <div class="shell">
-<nav class="rail" aria-label="Chapters"><b>Buggy workshop manual</b><a href="#overview"><span></span>Overview</a><a href="#build"><span></span>Build order</a><a href="#frame"><span>1</span>Frame</a><a href="#suspension"><span>2</span>Suspension</a><a href="#steering"><span>3</span>Steer-by-wire</a><a href="#brakes"><span>4</span>Brakes</a><a href="#drive"><span>5</span>Electric drive</a><a href="#autonomy"><span>6</span>Self-driving</a><a href="#wiring"><span>7</span>Wiring</a><a href="#simulation"><span>8</span>Simulation and IPG</a><a href="#drives"><span>9</span>First drives</a><a href="#assumed"><span></span>Assumed measurements</a><a href="#make"><span></span>Parts to make</a><a href="#buy"><span></span>Parts to buy</a><a href="#cad"><span></span>CAD files</a></nav>
+<nav class="rail" aria-label="Chapters"><b>aBAJA workshop manual</b><a href="#overview"><span></span>Overview</a><a href="#build"><span></span>Build order</a><a href="#frame"><span>1</span>Frame</a><a href="#suspension"><span>2</span>Suspension</a><a href="#steering"><span>3</span>Steer-by-wire</a><a href="#brakes"><span>4</span>Brakes</a><a href="#drive"><span>5</span>Electric drive</a><a href="#autonomy"><span>6</span>Self-driving</a><a href="#wiring"><span>7</span>Wiring</a><a href="#simulation"><span>8</span>Simulation and IPG</a><a href="#drives"><span>9</span>First drives</a><a href="#assumed"><span></span>Assumed measurements</a><a href="#make"><span></span>Parts to make</a><a href="#buy"><span></span>Parts to buy</a><a href="#cad"><span></span>CAD files</a></nav>
 <main>
 <section id="overview" class="chapter">
- <h1 tabindex="-1" style="outline:none">An off-road buggy that drives by hand or by wire</h1>
- <p class="lead">A single-seat electric buggy to study, change and build. Every size, load, wire and part is here.</p>
+ <h1 tabindex="-1" style="outline:none">aBAJA, the autonomous (driverless) buggy</h1>
+ <p class="lead">A single-seat electric buggy that can drive itself, with a driver on board who can take over. Study it, change it and build it. Every size, load, wire and part is here.</p>
  <div class="views" role="group" aria-label="Choose a view" id="views"></div>
  <div class="stage" id="stage"><img alt="Buggy, drag to turn" id="shot" draggable="false" src="media/hero.webp"></div>
  <div class="turnbar" id="turnbar"><button class="btn" id="play">Spin</button><input type="range" id="angle" min="0" value="0" aria-label="Turn the car"><span>Drag the car to turn it</span></div>
@@ -111,7 +111,7 @@ figcaption{color:var(--ink2);font-size:15px;margin-top:8px}
  <blockquote><strong>This is a digital design. No car has been built from it.</strong> Results come from CAD and simulation. Welds, tyres and bushes use assumed values. Have an engineer review it before you build.</blockquote>
  <div class="two">
   <div><h3>What it can do</h3><p>A person drives it with a normal wheel and pedals. In auto mode two servos turn the same steering column and press the same brake. The driver can overrule both at any time.</p><p>The cage, A-arms, H-arms and electronics were each sized by calculation, then checked for clearance and strength.</p></div>
-  <div><h3>Where to start</h3><ul><li><a href="#assumed">Assumed measurements</a> for every value nobody has measured yet, and how to measure it</li><li><a href="#build">Build order</a> for tools, steps and smaller first projects</li><li><a href="#suspension">Suspension</a> for the points and arm design</li><li><a href="#steering">Steer-by-wire</a> and <a href="#brakes">brakes</a> for the actuators and their failures</li><li><a href="#simulation">Simulation</a> for the driving, camera and CarMaker work</li><li><a href="#make">Parts to make</a> and <a href="#buy">parts to buy</a></li></ul></div>
+  <div><h3>Where to start</h3><ul><li><a href="#assumed">Assumed measurements</a> for every value nobody has measured yet, and how to measure it</li><li><a href="#build">Build order</a> for tools, steps and smaller first projects</li><li><a href="#suspension">Suspension</a> for the points and arm design</li><li><a href="#steering">Steer-by-wire</a> and <a href="#brakes">brakes</a> for the actuators and their failures</li><li><a href="#simulation">Simulation</a> for the driving, camera and CarMaker work</li><li><a href="#make">Parts to make</a> and <a href="#buy">parts to buy</a></li><li><a href="https://varghese-alen.github.io/#/project/drive-by-wire-buggy">The short version</a> on my portfolio</li></ul></div>
  </div>
 </section>
 <section id="build" class="chapter" hidden><p class="no">Workshop</p><h2 class="title" tabindex="-1">Build order</h2><h3>Before you start</h3>

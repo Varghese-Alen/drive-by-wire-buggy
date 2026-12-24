@@ -1,6 +1,6 @@
-# Drive-by-wire off-road buggy
+# aBAJA, the autonomous (driverless) buggy
 
-A single-seat electric off-road buggy you can study, change and build. A person can always drive it by hand. It can also steer, brake and accelerate by computer.
+A single-seat electric off-road buggy you can study, change and build. A person can always drive it by hand. It can also steer, brake and accelerate by computer. Auto mode still needs a driver on board, ready to take over.
 
 ![The buggy](media/hero.webp)
 
