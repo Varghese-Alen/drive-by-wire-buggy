@@ -5,7 +5,7 @@ The licence covers the CAD, scripts, data and text made for this project. These 
 | Material | Where | Owner and licence |
 |---|---|---|
 | Three road pictures with drawings on them | `software/perception/examples/*_kitti.webp` | [KITTI Vision Benchmark Suite](https://www.cvlibs.net/datasets/kitti/), Karlsruhe Institute of Technology and Toyota Technological Institute at Chicago, CC BY-NC-SA 3.0. Number plates blurred. The changed pictures keep that licence |
-| One off-road picture with drawings on it | `software/perception/examples/offroad_rellis.webp` | [RELLIS-3D](https://github.com/unmannedlab/RELLIS-3D), Texas A&M University, CC BY-NC-SA 3.0. The changed picture keeps that licence |
+| Off-road pictures with drawings on them | `software/perception/examples/offroad*_rellis.webp` | [RELLIS-3D](https://github.com/unmannedlab/RELLIS-3D), Texas A&M University, CC BY-NC-SA 3.0. The changed picture keeps that licence |
 | YOLOX-S object model | not included | [OpenCV Zoo](https://github.com/opencv/opencv_zoo), Apache 2.0 |
 
 KITTI: A. Geiger, P. Lenz, C. Stiller, R. Urtasun, "Vision meets Robotics: The KITTI Dataset", 2013.

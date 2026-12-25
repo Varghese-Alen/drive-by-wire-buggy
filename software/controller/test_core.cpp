@@ -1,5 +1,6 @@
 // PC tests for safety_core.h: a small model of the servos and brakes, then every fault in the wiring fault table.
 #include "safety_core.h"
+#include <algorithm>
 #include <cstdio>
 #include <cstdlib>
 #include <functional>
@@ -11,7 +12,7 @@ static const char* NM[] = {"off", "self test", "manual", "ready", "auto", "safe 
 
 struct Rig {
   Core core; Inputs in; Outputs o; uint8_t ctr = 0; bool pc = true; Command c; int ms = 0;
-  float col = 0, rod = 0, stuckBar = -1, runaway = 0, footBar = 0, clutchT = 0; bool clutchReal = false, freezeCounter = false; float bias = 0;
+  float col = 0, rod = 0, stuckBar = -1, runaway = 0, footBar = 0, clutchT = 0; bool clutchReal = false, freezeCounter = false; float bias = 0, bar = 0, lagMs = 0;
   std::function<void(Rig&)> hook;
   void run(int k) {
     for (int i = 0; i < k; i++, ms++) {
@@ -21,7 +22,8 @@ struct Rig {
       clutchT = o.clutch ? 15 : clutchT > 0 ? clutchT - 1 : 0; clutchReal = clutchT > 0;    // clutch lets go 15 ms after the signal
       if (clutchReal) col += runaway != 0 ? runaway * .001f : (o.steerDeg - col) * .001f / .010f;
       rod += (o.rodMm - rod) * .001f / .012f;
-      in.angleA = col; in.angleB = col + bias; in.rodMm = rod; in.frontBar = stuckBar >= 0 ? stuckBar : core.barAtRod(rod) + footBar; in.rearBar = in.frontBar * .578f;
+      bar = lagMs > 0 ? bar + (core.barAtRod(rod) - bar) / lagMs : core.barAtRod(rod);
+      in.angleA = col; in.angleB = col + bias; in.rodMm = rod; in.frontBar = stuckBar >= 0 ? stuckBar : bar + footBar; in.rearBar = in.frontBar * .578f;
       in.contactorClosed = o.contactor; o = core.step(in);
       if (o.mode == Mode::Auto || o.mode == Mode::Manual) in.speedKmh += (o.throttle * 9.f - .3f) * .001f;
       in.speedKmh -= in.frontBar / 64 * 28.f * .001f; if (in.speedKmh < 0) in.speedKmh = 0;
@@ -41,6 +43,7 @@ static void fault(const char* name, std::function<void(Rig&)> inject, uint16_t w
   fprintf(csv, "%s,%d,%s,%d,%.1f,%.1f,%.2f,%s\n", name, td, NM[int(r.o.mode)], tc, mv, v0, t / 1000., ok ? "pass" : "fail");
 }
 int main(int argc, char** argv) {
+  int worst = 0;
   csv = fopen(argc > 1 ? argv[1] : "fault_tests.csv", "w"); fprintf(csv, "fault,found_ms,mode_after,steering_free_ms,column_moved_deg,speed_kmh,time_to_stop_s,result\n");
   { Rig r; r.run(50); CHECK(r.o.mode == Mode::Off && !r.o.contactor && !r.o.clutch); r.in.keyOn = true; r.run(600); CHECK(r.o.mode == Mode::Manual && r.o.contactor && !r.o.clutch); }
   { Rig r; r.in.keyOn = true; r.run(600); r.in.keyAuto = true; r.run(300); CHECK(r.o.mode == Mode::Manual); }                                     // foot not on brake
@@ -54,6 +57,10 @@ int main(int argc, char** argv) {
   { Rig r; r.toAuto(20); uint8_t b[8]; Command c = r.c; packCommand(c, b); int caught = 0; for (int k = 0; k < 64; k++) { uint8_t q[8]; for (int i = 0; i < 8; i++) q[i] = b[i]; q[k / 8] ^= 1 << (k % 8); caught += !unpackCommand(q).crcOk; } CHECK(caught == 64); }
   { Rig r; r.toAuto(20); r.c.columnDeg = NAN; r.hook = [](Rig& q) { q.in.cmd.columnDeg = NAN; }; r.run(200); CHECK(r.o.mode == Mode::SafeStop && std::isfinite(r.o.steerDeg)); }
   { Rig r; r.toAuto(20); r.pc = false; r.run(4000); CHECK(r.o.mode == Mode::SafeStop); r.pc = true; r.run(500); CHECK(r.o.mode == Mode::SafeStop); r.in.keyAuto = false; r.run(100); CHECK(r.o.mode == Mode::Manual && r.o.faults == 0); }  // needs the key
+  for (float lag : {10.f, 20.f, 30.f, 40.f}) for (float b : {.3f, .6f, 1.f}) {   // found by the off-road simulation: slow oil pressure looked like a driver braking
+    Rig r; r.lagMs = lag; r.toAuto(20); for (int i = 0; i < 4; i++) { r.c.brake = b; r.run(150); r.c.brake = 0; r.run(400); } CHECK(r.o.mode == Mode::Auto && r.o.faults == 0);
+    r.c.brake = b; r.run(200); r.c.brake = 0; r.run(20); r.footBar = 15; int t = 0; while (r.o.mode == Mode::Auto && t < 500) { r.run(1); t++; } CHECK(t <= 200 && r.o.mode == Mode::Manual); worst = std::max(worst, t); }
+  printf("driver brakes while the servo lets go, slow oil: hand control after %d ms at most\n", worst);
   fault("Angle sensors differ", [](Rig& r) { r.bias = 2.5f; }, F_ANGLE_AB, true, 10);
   fault("Steering servo runs away", [](Rig& r) { r.runaway = 180; }, F_STEER_MOVE, true, 30);
   fault("Steering servo alarm", [](Rig& r) { r.in.steerAlarm = true; }, F_STEER_ALARM, true, 2);

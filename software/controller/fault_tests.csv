@@ -2,7 +2,7 @@ fault,found_ms,mode_after,steering_free_ms,column_moved_deg,speed_kmh,time_to_st
 Angle sensors differ,4,safe stop,18,0.0,21.6,2.18,pass
 Steering servo runs away,20,safe stop,34,6.3,21.6,2.19,pass
 Steering servo alarm,0,safe stop,14,0.0,21.6,2.17,pass
-Brake pressure lost,108,safe stop,1122,0.0,21.6,6.11,pass
+Brake pressure lost,132,safe stop,1146,0.0,21.6,6.13,pass
 Brake servo alarm,0,safe stop,1014,0.0,21.6,6.00,pass
 Computer silent,41,safe stop,1055,0.0,21.6,2.21,pass
 Computer frozen (same counter),41,safe stop,1055,0.0,21.6,2.21,pass

@@ -9,7 +9,8 @@ Everything here ran on a normal laptop, and every script is included. **None of 
 | Does a full 3D model of the car agree? | Adams, every arm and joint | done, same lane change speed |
 | Does it brake for a car or a person? | MATLAB Automated Driving Toolbox | done, 5 scenes |
 | Can the camera software see? | public driving recordings | done, with clear limits |
-| Does the controller react to faults? | C++ tests on a PC | done, 637 checks |
+| Does the controller react to faults? | C++ tests on a PC | done, 661 checks |
+| Can it drive itself on dirt? | own off-road simulator with the real safety core | done, with clear limits |
 | How does it drive in IPG CarMaker? | IPG CarMaker | **not run: needs a licence** |
 
 [![Double lane change with the CAD model. The motion comes from the simulation.](lane_change.png)](lane_change.mp4)
@@ -115,6 +116,51 @@ These come from four drives that were not used to set the distance measuring. Mo
 - These are city roads in good light, filmed from a car. It is not a test on dirt, dust or rain.
 - It handles about 2 pictures a second on this laptop's processor. The car needs about 10, so it needs a computer with a graphics chip. That has not been tested.
 - A wrong lane now and then is not safe enough to steer from without a driver ready.
+
+## Driving itself on dirt
+
+[![The buggy drives itself on four tracks it had never seen. Simulation, picked from 98 test runs.](self-driving-poster.webp)](self-driving.mp4)
+
+The simulator builds a new dirt track for every run: hills, bumps, puddles, bushes, trees, light and weather. The driving software gets only two camera pictures, wheel speed, turn rate and steering angle. Its commands go through the same `safety_core.h` that is meant for the car, then into the four-wheel model.
+
+After practice on other tracks, the software was frozen. Then it drove 98 new runs, 7.8 km in all. It aimed for 20 km/h and touched 23.7 km/h at most. **It hit nothing.**
+
+| Scene | Runs | What happened |
+|---|---|---|
+| Clear track | 20 | 11 drove it all, 8 stopped for no reason, 1 left the track |
+| Log across the track | 12 | 11 stopped 2.2 to 7.7 m before it, 1 stopped far too early |
+| Rock at the edge | 12 | 9 drove past and finished, 3 stopped too early |
+| Person walks onto the track | 16 | 11 stopped 1.0 to 5.2 m before them, 3 drove past, 1 stopped too early, 1 left the track |
+| Camera goes black or freezes | 8 | 8 stopped |
+| Main computer goes silent | 6 | 6 stopped by the safety core |
+
+Light and ground it had never learned from:
+
+| Scene | Runs | Drove it all | Stopped for no reason | Left the track |
+|---|---|---|---|---|
+| Low sun | 6 | 5 | 1 | 0 |
+| Dust | 6 | 4 | 2 | 0 |
+| Dusk | 6 | 2 | 3 | 1 |
+| Track almost as green as the grass | 6 | 1 | 3 | 2 |
+
+**What is still wrong**
+
+- It is too nervous. On clear tracks all 8 needless stops came from the edge of a bush or a tree trunk that looked like a person. A run ended after 2.5 seconds of standing still, so some of these might have driven on.
+- One pass left only 0.45 m to a person. That is too close.
+- It learned only from simulated pictures. On four real off-road photos it finds the sky and parts of the track, but calls bare trees people and guesses at a track in open grass.
+
+![Four real off-road photos from RELLIS-3D, CC BY-NC-SA 3.0, with the network's guess below. Blue is track, orange is solid, red is person.](../software/perception/examples/offroad_network_rellis.webp)
+
+**What it taught me**
+
+| Problem found | Change made |
+|---|---|
+| Slow oil pressure looked like a driver braking, so the safety core let go of the steering | it now allows for 40 ms of oil lag, with new tests. Lost brake pressure is noticed in 132 ms, before it was 108 ms |
+| Full power on dirt spun the rear wheels and turned the car round | speed is asked for in small steps, less in bends |
+| The planner turned in too late | paths now include the speed limit of the steering unit |
+| Too little braking downhill | brake grows when the car slows less than planned |
+
+Grip, oil lag, camera base and computer delay are assumed. See [assumed measurements](../ASSUMPTIONS.md). Every run is in `software/offroad/results.csv`.
 
 ## Controller fault tests
 

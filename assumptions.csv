@@ -34,3 +34,7 @@ Camera and test scenes,Camera distance error,"measured on public city recordings
 Camera and test scenes,Missed objects,4.2%,"same test, over many pictures",,,
 Camera and test scenes,Lane width and curve,"3.5 m, 25 m radius",measure your own test area,,,
 Camera and test scenes,Grip in the braking scenes,0.5 to 0.9,same pull test as above,,,
+Camera and test scenes,Grip on the dirt tracks,"0.5 to 0.7, a new value for each run","same pull test, on dirt",self-driving runs,,
+Camera and test scenes,Distance between the two lenses,120 mm,"measure your stereo camera, lens centre to lens centre",distance error,,
+Camera and test scenes,Delay from picture to command,100 ms,"film a light and the actuator together, count the frames",stopping distance,,
+Camera and test scenes,Oil pressure lag behind the brake rod,30 ms,log rod position and pressure during a fast press,when the safety core reacts,,

@@ -83,6 +83,10 @@ Every other weight comes from the drawn shape and the material's density. Welds 
 | Camera distance error | measured on public city recordings, not on this car | put a target at known distances up to 40 m, on your ground |
 | Missed objects | 4.2% | same test, over many pictures |
 | Lane width and curve | 3.5 m, 25 m radius | measure your own test area |
+| Grip on the dirt tracks | 0.5 to 0.7, a new value for each run | same pull test, on dirt |
+| Distance between the two lenses | 120 mm | measure your stereo camera, lens centre to lens centre |
+| Delay from picture to command | 100 ms | film a light and the actuator together, count the frames |
+| Oil pressure lag behind the brake rod | 30 ms | log rod position and pressure during a fast press |
 | Grip in the braking scenes | 0.5 to 0.9 | same pull test as above |
 
 ## After you measure

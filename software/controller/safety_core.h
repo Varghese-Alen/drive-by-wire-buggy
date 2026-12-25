@@ -22,6 +22,7 @@ struct Config {
   float rodMax = 40.f, rodRate = 600.f;          // mm, mm/s
   float slackMm = 12.f, fullBar = 64.f, tableExp = 1.6f;
   float pressureTrip = 12.f; uint32_t pressureTripMs = 60;
+  float oilLagMs = 40.f;         // allowance: oil pressure follows the rod late, so expect a band and not one value
   float driverBrakeBar = 8.f; uint32_t driverBrakeMs = 20;
   uint32_t pcSilentMs = 60, holdPathMs = 1000, startBrakeMs = 300;
   float safeStopBrake = 0.40f, readyBar = 20.f;  // 40% of rod force; 20 bar to hold still
@@ -106,9 +107,11 @@ class Core {
     if (in.brakeAlarm) f |= F_BRAKE_ALARM;
     if (held(tPedal, !(std::fabs(in.pedalA - in.pedalB) <= k.pedalABTrip), k.pedalMs)) f |= F_PEDAL_AB;
     if (held(tMove, clutch && std::fabs(in.angleA - steerRef) > k.steerTrip, k.steerTripMs)) f |= F_STEER_MOVE;
-    float want = barAtRod(in.rodMm);
-    if (held(tPress, active && in.frontBar < want - k.pressureTrip, k.pressureTripMs)) f |= F_BRAKE_PRESSURE;
-    driverBrake = held(tFoot, mode == Mode::Auto && in.frontBar > want + k.driverBrakeBar, k.driverBrakeMs);
+    float want = barAtRod(in.rodMm), lag = 1.f / k.oilLagMs;
+    wantHigh = want > wantHigh ? want : wantHigh + (want - wantHigh) * lag;   // the most and least pressure the servo itself can explain
+    wantLow = want < wantLow ? want : wantLow + (want - wantLow) * lag;
+    if (held(tPress, active && in.frontBar < wantLow - k.pressureTrip, k.pressureTripMs)) f |= F_BRAKE_PRESSURE;
+    driverBrake = held(tFoot, mode == Mode::Auto && in.frontBar > wantHigh + k.driverBrakeBar, k.driverBrakeMs);
     if (active && now - lastCmd > k.pcSilentMs) f |= F_PC_SILENT;
     if (held(tCont, wantContactor && !in.contactorClosed, k.contactorMs)) f |= F_CONTACTOR;
     faults |= f; live = f;
@@ -177,6 +180,6 @@ class Core {
 
   Mode mode = Mode::Off; Command cmd; bool have = false, clutch = false, steerAllowed = true, keyWas = false, wantContactor = false, driverBrake = false;
   uint32_t now = 0, since = 0, lastCmd = 0, tAB = 0, tMove = 0, tPress = 0, tFoot = 0, tPedal = 0, tCont = 0; uint16_t faults = 0, live = 0;
-  float steerRef = 0, rodCmd = 0, I = 0;
+  float steerRef = 0, rodCmd = 0, I = 0, wantHigh = 0, wantLow = 0;
 };
 }  // namespace buggy

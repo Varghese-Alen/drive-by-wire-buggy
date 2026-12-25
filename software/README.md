@@ -12,6 +12,20 @@
 
 You need Python, NumPy and OpenCV 5. The object model is YOLOX-S, a ready-trained network from [OpenCV Zoo](https://github.com/opencv/opencv_zoo) under Apache 2.0. The model and the recordings are not copied here. Download them from their owners.
 
+## `offroad/`: driving itself on dirt, in simulation
+
+| File | Does |
+|---|---|
+| `drive.py` | the driving software: sees the track, plans a path, picks a speed |
+| `trail_net.py`, `trail.onnx` | the small network, and how it learns |
+| `world.py` | makes the tracks and draws the camera pictures |
+| `plant.cpp` | the car model around the real safety core |
+| `simulate.py` | runs the tests and scores them |
+| `film.py`, `real_photos.py` | makes the film, tries real photos |
+| `results.csv` | all 98 final runs |
+
+You need Python with NumPy, SciPy, OpenCV and ModernGL, plus a C++ compiler. PyTorch is only for teaching the network again.
+
 ## `controller/`: what keeps it safe
 
 | File | Does |
