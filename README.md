@@ -1,4 +1,4 @@
-# aBAJA, the autonomous (driverless) buggy
+# aBaja SAE India, the autonomous buggy
 
 A single-seat electric off-road buggy you can study, change and build. A person can always drive it by hand. It can also steer, brake and accelerate by computer. Auto mode still needs a driver on board, ready to take over.
 
